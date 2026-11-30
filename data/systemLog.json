@@ -1,5 +1,89 @@
 [
     {
+        "id": 18690037,
+        "log_time": "2026-11-30 23:02:46",
+        "log_type": "update00991A",
+        "content": "00991A 成分股資料更新完成, 共耗時 1.57 秒",
+        "result": "end"
+    },
+    {
+        "id": 18690036,
+        "log_time": "2026-11-30 23:02:44",
+        "log_type": "update00991A",
+        "content": "取得交易日期 [2026-11-30], 開始更新 00991A 成分股資料",
+        "result": "start"
+    },
+    {
+        "id": 18690035,
+        "log_time": "2026-11-30 23:02:44",
+        "log_type": "update00403A",
+        "content": "00403A 成分股資料更新完成, 共耗時 1.53 秒",
+        "result": "end"
+    },
+    {
+        "id": 18690034,
+        "log_time": "2026-11-30 23:02:43",
+        "log_type": "update00403A",
+        "content": "取得交易日期 [2026-11-30], 開始更新 00403A 成分股資料",
+        "result": "start"
+    },
+    {
+        "id": 18690033,
+        "log_time": "2026-11-30 23:02:43",
+        "log_type": "update00981A",
+        "content": "00981A 成分股資料更新完成, 共耗時 2.04 秒",
+        "result": "end"
+    },
+    {
+        "id": 18690032,
+        "log_time": "2026-11-30 23:02:41",
+        "log_type": "update00981A",
+        "content": "取得交易日期 [2026-11-30], 開始更新 00981A 成分股資料",
+        "result": "start"
+    },
+    {
+        "id": 18690031,
+        "log_time": "2026-11-30 23:02:40",
+        "log_type": "generateDailyDashboard",
+        "content": "[2026-11-30] 盤後篩選及評分排行已完成, 共耗時 565.07 秒",
+        "result": "end"
+    },
+    {
+        "id": 18690030,
+        "log_time": "2026-11-30 23:02:24",
+        "log_type": "trackComboPerformance",
+        "content": "[2026-11-30] 組合追蹤資料已更新，累積共 18202 筆",
+        "result": "success"
+    },
+    {
+        "id": 18690029,
+        "log_time": "2026-11-30 23:02:23",
+        "log_type": "topPerformingGenerateDailyDashboard",
+        "content": "[2026-11-30] 排行分析完成，共 688 檔",
+        "result": "success"
+    },
+    {
+        "id": 18690028,
+        "log_time": "2026-11-30 23:02:23",
+        "log_type": "generateDailyDashboard",
+        "content": "[2026-11-30] 篩選分析完成，共 0 檔",
+        "result": "success"
+    },
+    {
+        "id": 18690027,
+        "log_time": "2026-11-30 22:53:15",
+        "log_type": "generateDailyDashboard",
+        "content": "[2026-11-30] 資料數量正常, 開始進行盤後篩選及評分排行",
+        "result": "start"
+    },
+    {
+        "id": 18690026,
+        "log_time": "2026-11-30 22:52:43",
+        "log_type": "getSBLSold",
+        "content": "證交所回傳錯誤訊息：錯誤：無法取得資料。請檢查網路連線或 API 網址。, 準備執行第 1 次重試",
+        "result": "warning"
+    },
+    {
         "id": 18690025,
         "log_time": "2026-11-30 22:46:42",
         "log_type": "updateAllHistory",
