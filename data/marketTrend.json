@@ -1,10 +1,10 @@
 {
-    "date": "2026-11-30",
-    "score": 48,
+    "date": "2026-12-01",
+    "score": 52,
     "trend": "🟡 中性",
     "scoreDetail": {
         "index": {
-            "score": -5,
+            "score": 0,
             "max": 35
         },
         "futures": {
@@ -12,25 +12,21 @@
             "max": 25
         },
         "sentiment": {
-            "score": -10,
+            "score": 0,
             "max": 20
         },
         "institutional": {
-            "score": 16,
+            "score": 9,
             "max": 20
         }
     },
     "index": {
-        "close": 41119.55,
-        "changePercent": 4.608390946594189,
-        "change5d": 11.70181699445479,
-        "change20d": -8.460770603119217,
+        "close": 41540.04,
+        "changePercent": 1.0226036033954602,
+        "change5d": 3.533417160261058,
+        "change20d": -4.081275454574422,
         "change60d": null,
         "history": [
-            {
-                "date": "09\/01",
-                "value": 46948.72
-            },
             {
                 "date": "09\/02",
                 "value": 46164.72
@@ -266,32 +262,30 @@
             {
                 "date": "11\/30",
                 "value": 41119.55
+            },
+            {
+                "date": "12\/01",
+                "value": 41540.04
             }
         ]
     },
     "futures": {
         "txf": {
-            "long": 8387,
-            "short": 118370,
-            "net": -109983
+            "long": 8143,
+            "short": 118727,
+            "net": -110584
         },
         "mxf": {
-            "long": 8402,
-            "short": 1660,
-            "net": 6742
+            "long": 8240,
+            "short": 2089,
+            "net": 6151
         },
         "tmf": {
-            "long": 15287,
-            "short": 2132,
-            "net": 13155
+            "long": 13135,
+            "short": 2617,
+            "net": 10518
         },
         "history": [
-            {
-                "date": "09\/01",
-                "txf": -78706,
-                "mxf": 5006,
-                "tmf": 31186
-            },
             {
                 "date": "09\/02",
                 "txf": -85329,
@@ -645,20 +639,21 @@
                 "txf": -109983,
                 "mxf": 6742,
                 "tmf": 13155
+            },
+            {
+                "date": "12\/01",
+                "txf": -110584,
+                "mxf": 6151,
+                "tmf": 10518
             }
         ]
     },
     "sentiment": {
-        "retailRatio": -15.78,
-        "putCallRatio": 60.44,
-        "putCallRatioPercentile": 27.5,
-        "trend": "🔴 稍偏空",
+        "retailRatio": -13.71,
+        "putCallRatio": 72.42,
+        "putCallRatioPercentile": 54.2,
+        "trend": "🟡 中性",
         "history": [
-            {
-                "date": "09\/01",
-                "retailRatio": -3.54,
-                "putCallRatio": 110.04
-            },
             {
                 "date": "09\/02",
                 "retailRatio": 9.52,
@@ -953,46 +948,42 @@
                 "date": "11\/30",
                 "retailRatio": -15.78,
                 "putCallRatio": 60.44
+            },
+            {
+                "date": "12\/01",
+                "retailRatio": -13.71,
+                "putCallRatio": 72.42
             }
         ]
     },
     "institutional": {
         "total": {
-            "buy": 6488,
-            "sell": 5951.1,
-            "net": 536.9,
-            "ma20": -576.6
+            "buy": 4696.3,
+            "sell": 4439,
+            "net": 257.3,
+            "ma20": -490.5
         },
         "foreign": {
-            "buy": 5634,
-            "sell": 5291.4,
-            "net": 342.6
+            "buy": 3953.1,
+            "sell": 3936.1,
+            "net": 17
         },
         "trust": {
-            "buy": 466.9,
-            "sell": 342.6,
-            "net": 124.3
+            "buy": 595.1,
+            "sell": 356.8,
+            "net": 238.3
         },
         "dealer": {
-            "buy": 80.8,
-            "sell": 76.6,
-            "net": 4.2
+            "buy": 104.8,
+            "sell": 116.1,
+            "net": -11.3
         },
         "dealerRisk": {
-            "buy": 306.3,
-            "sell": 240.6,
-            "net": 65.7
+            "buy": 43.3,
+            "sell": 29.9,
+            "net": 13.4
         },
         "history": [
-            {
-                "date": "09\/01",
-                "total": 566.4,
-                "total20MA": null,
-                "foreign": 267.1,
-                "trust": 136,
-                "dealer": 31.6,
-                "dealerRisk": 131.7
-            },
             {
                 "date": "09\/02",
                 "total": -1150.3,
@@ -1158,7 +1149,7 @@
             {
                 "date": "09\/30",
                 "total": 386.6,
-                "total20MA": -22.6,
+                "total20MA": null,
                 "foreign": 296.3,
                 "trust": 77.8,
                 "dealer": 13.8,
@@ -1523,33 +1514,30 @@
                 "trust": 124.3,
                 "dealer": 4.2,
                 "dealerRisk": 65.7
+            },
+            {
+                "date": "12\/01",
+                "total": 257.3,
+                "total20MA": -490.5,
+                "foreign": 17,
+                "trust": 238.3,
+                "dealer": -11.3,
+                "dealerRisk": 13.4
             }
         ]
     },
     "signals": [
         {
             "type": "bearish",
-            "text": "加權指數近20日跌幅明顯，中期趨勢偏弱"
+            "text": "加權指數中期走勢偏弱"
         },
         {
             "type": "bearish",
             "text": "外資大台期貨淨空單仍處高檔"
         },
         {
-            "type": "warning",
-            "text": "選擇權 P\/C OI Ratio 偏低（百分位 28%），需留意市場過度樂觀"
-        },
-        {
-            "type": "bullish",
-            "text": "外資現貨單日大幅買超，法人籌碼偏多"
-        },
-        {
             "type": "bullish",
             "text": "投信單日明顯買超"
-        },
-        {
-            "type": "bullish",
-            "text": "三大法人單日合計明顯買超"
         }
     ]
 }
