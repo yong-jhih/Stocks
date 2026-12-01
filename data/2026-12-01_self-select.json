@@ -1,0 +1,228 @@
+[
+    {
+        "stock_id": "1477",
+        "stock_name": "聚陽",
+        "stock_type": "TSE",
+        "industry": "紡織纖維",
+        "subIndustry": [
+            " 成衣及其它家居紡織類品"
+        ],
+        "concept": [
+            "傳產內需股",
+            "台商越南",
+            "台幣貶值受惠",
+            "運動休閒"
+        ],
+        "score": 58,
+        "rating": "B",
+        "strategy_type": "籌碼潛伏",
+        "ma_strategy": "均線偏離",
+        "confidence": 0.67,
+        "trend_score": 25,
+        "momentum_score": 0,
+        "chip_score": 30,
+        "structure_score": 0,
+        "risk_score": 0,
+        "shareholder_analysis": {
+            "trend": "bullish",
+            "label": "籌碼明顯集中",
+            "score": 6,
+            "latest_change": -2770,
+            "latest_change_percent": -9.96,
+            "period_change": -6109,
+            "period_change_percent": -19.6,
+            "average_lots_change_percent": 24.37,
+            "consecutive_up": 0,
+            "consecutive_down": 7,
+            "down_streak_level": "long",
+            "data_count": 8,
+            "analysis_period_weeks": 8
+        },
+        "close": 243.5,
+        "yesterday_high": 244.5,
+        "yesterday_low": 234,
+        "vol": 2496,
+        "vol_ratio": 0.62,
+        "rank10": 96.43,
+        "rank20": 97.67,
+        "amp10": 12.93,
+        "amp20": 21.34,
+        "ma5": 230.5,
+        "ma10": 226.85,
+        "ma20": 220.68,
+        "ma60": 206.43,
+        "vma5": 3018,
+        "vma10": 2890,
+        "vma20": 2668,
+        "bia5": 5.64,
+        "bia10": 7.34,
+        "bia20": 10.34,
+        "con1": 38.88,
+        "con5": 29.41,
+        "con10": 27.84,
+        "con20": 24.22,
+        "foreign_buy_sell": 532306,
+        "trust_buy_sell": 489387,
+        "foreign_sum5": 4417,
+        "foreign_sum10": 6272,
+        "foreign_sum20": 11606,
+        "trust_sum5": -114,
+        "trust_sum10": 1628,
+        "trust_sum20": 1745,
+        "foreign_streak_days": 5,
+        "trust_streak_days": 1,
+        "margin_balance": 978,
+        "margin_balance_diff": -32,
+        "margin_balance_diff_sum5": -84,
+        "squeeze": 1.93,
+        "bullet": 2.47,
+        "net_sbl": 20,
+        "net_sbl_sum5": 81,
+        "sbl_total": 11742,
+        "sbl_sold_balance": 5161,
+        "signals": {
+            "trend": {
+                "多頭排列": 15,
+                "均線上彎": 10
+            },
+            "momentum": [],
+            "chip": {
+                "法人集中": 12,
+                "外資連買": 10,
+                "融資減肥": 6,
+                "股東明顯減少": 8,
+                "平均持股增加": 3
+            },
+            "risk": [],
+            "structure": []
+        },
+        "tags": [
+            "多頭排列",
+            "均線上彎",
+            "法人集中",
+            "外資連買",
+            "融資減肥",
+            "股東明顯減少",
+            "平均持股增加"
+        ],
+        "trigger_reasons": [
+            "外資連買 5 日",
+            "法人持股集中度提升"
+        ],
+        "matched_combos": [
+            "假止跌"
+        ]
+    },
+    {
+        "stock_id": "4961",
+        "stock_name": "天鈺",
+        "stock_type": "TSE",
+        "industry": "半導體業",
+        "subIndustry": [
+            " LED驅動IC",
+            " 平面顯示器驅動IC",
+            " 電源管理IC"
+        ],
+        "concept": [
+            "Apple",
+            "折疊式手機",
+            "智慧音箱"
+        ],
+        "score": 28,
+        "rating": "D",
+        "strategy_type": "高風險",
+        "ma_strategy": "均線轉弱",
+        "confidence": 0.3,
+        "trend_score": 4,
+        "momentum_score": 0,
+        "chip_score": 18,
+        "structure_score": 10,
+        "risk_score": -38,
+        "shareholder_analysis": {
+            "trend": "neutral",
+            "label": "籌碼中性",
+            "score": 0,
+            "latest_change": 77,
+            "latest_change_percent": 0.2,
+            "period_change": -372,
+            "period_change_percent": -0.94,
+            "average_lots_change_percent": 0.98,
+            "consecutive_up": 1,
+            "consecutive_down": 0,
+            "down_streak_level": "none",
+            "data_count": 8,
+            "analysis_period_weeks": 8
+        },
+        "close": 176,
+        "yesterday_high": 177,
+        "yesterday_low": 170.5,
+        "vol": 729,
+        "vol_ratio": 0.67,
+        "rank10": 56.67,
+        "rank20": 63.75,
+        "amp10": 18.87,
+        "amp20": 26.58,
+        "ma5": 169.8,
+        "ma10": 171.3,
+        "ma20": 173.1,
+        "ma60": 177.95,
+        "vma5": 1717,
+        "vma10": 1472,
+        "vma20": 1247,
+        "bia5": 3.65,
+        "bia10": 2.74,
+        "bia20": 1.68,
+        "con1": 29.07,
+        "con5": 15.97,
+        "con10": 2.5,
+        "con20": 5.36,
+        "foreign_buy_sell": 285272,
+        "trust_buy_sell": -70000,
+        "foreign_sum5": 744,
+        "foreign_sum10": 285,
+        "foreign_sum20": 965,
+        "trust_sum5": 54,
+        "trust_sum10": 102,
+        "trust_sum20": 451,
+        "foreign_streak_days": 2,
+        "trust_streak_days": 0,
+        "margin_balance": 1382,
+        "margin_balance_diff": -33,
+        "margin_balance_diff_sum5": 15,
+        "squeeze": 1.93,
+        "bullet": 3.47,
+        "net_sbl": 9,
+        "net_sbl_sum5": 52,
+        "sbl_total": 6742,
+        "sbl_sold_balance": 2413,
+        "signals": {
+            "trend": {
+                "站上月線": 4
+            },
+            "momentum": [],
+            "chip": {
+                "法人集中": 12,
+                "融資減肥": 6
+            },
+            "risk": {
+                "假突破": -20,
+                "月線轉弱": -18
+            },
+            "structure": {
+                "量縮抗跌": 10
+            }
+        },
+        "tags": [
+            "站上月線",
+            "法人集中",
+            "融資減肥",
+            "假突破",
+            "月線轉弱",
+            "量縮抗跌"
+        ],
+        "trigger_reasons": [],
+        "matched_combos": [
+            "出貨警訊"
+        ]
+    }
+]
