@@ -11291,6 +11291,18 @@
         "stock_type": "TPEx",
         "industry": "半導體業"
     },
+    "7869": {
+        "stock_id": "7869",
+        "stock_name": "宏于電機",
+        "stock_type": "TPEx",
+        "industry": "電機機械"
+    },
+    "7889": {
+        "stock_id": "7889",
+        "stock_name": "騰勢",
+        "stock_type": "TPEx",
+        "industry": "食品工業"
+    },
     "8024": {
         "stock_id": "8024",
         "stock_name": "佑華",
@@ -11557,7 +11569,7 @@
     },
     "8155": {
         "stock_id": "8155",
-        "stock_name": "博智",
+        "stock_name": "博智電子",
         "stock_type": "TPEx",
         "industry": "電子零組件業"
     },
@@ -12406,6 +12418,12 @@
         "stock_name": "美賣*",
         "stock_type": "ESM",
         "industry": "數位雲端"
+    },
+    "6475": {
+        "stock_id": "6475",
+        "stock_name": "智賦科",
+        "stock_type": "ESM",
+        "industry": "電子零組件業"
     },
     "6483": {
         "stock_id": "6483",
@@ -13655,12 +13673,6 @@
         "stock_type": "ESM",
         "industry": "資訊服務業"
     },
-    "7869": {
-        "stock_id": "7869",
-        "stock_name": "宏于電機",
-        "stock_type": "ESM",
-        "industry": "電機機械"
-    },
     "7870": {
         "stock_id": "7870",
         "stock_name": "聯剛科技",
@@ -13762,12 +13774,6 @@
         "stock_name": "麗寶新藥",
         "stock_type": "ESM",
         "industry": "生技醫療業"
-    },
-    "7889": {
-        "stock_id": "7889",
-        "stock_name": "騰勢",
-        "stock_type": "ESM",
-        "industry": "食品工業"
     },
     "7890": {
         "stock_id": "7890",
@@ -14164,6 +14170,30 @@
         "stock_name": "視博網訊",
         "stock_type": "ESM",
         "industry": "光電業"
+    },
+    "7972": {
+        "stock_id": "7972",
+        "stock_name": "三福生醫",
+        "stock_type": "ESM",
+        "industry": "生技醫療業"
+    },
+    "7973": {
+        "stock_id": "7973",
+        "stock_name": "數位至匯",
+        "stock_type": "ESM",
+        "industry": "數位雲端"
+    },
+    "7974": {
+        "stock_id": "7974",
+        "stock_name": "數聯資安",
+        "stock_type": "ESM",
+        "industry": "數位雲端"
+    },
+    "7975": {
+        "stock_id": "7975",
+        "stock_name": "佳宸",
+        "stock_type": "ESM",
+        "industry": "半導體業"
     },
     "8058": {
         "stock_id": "8058",

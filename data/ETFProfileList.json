@@ -1565,6 +1565,18 @@
         "stock_type": "ETF",
         "industry": ""
     },
+    "009834": {
+        "stock_id": "009834",
+        "stock_name": "貝萊德世界黃金",
+        "stock_type": "ETF",
+        "industry": ""
+    },
+    "009835": {
+        "stock_id": "009835",
+        "stock_name": "貝萊德世界礦業",
+        "stock_type": "ETF",
+        "industry": ""
+    },
     "00983A": {
         "stock_id": "00983A",
         "stock_name": "主動中信ARK創新",
