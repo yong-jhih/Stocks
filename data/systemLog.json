@@ -1,5 +1,19 @@
 [
     {
+        "id": 18990018,
+        "log_time": "2026-12-05 02:32:04",
+        "log_type": "checkAndRun",
+        "content": "排行分析失敗",
+        "result": "error"
+    },
+    {
+        "id": 18990017,
+        "log_time": "2026-12-04 21:30:17",
+        "log_type": "generateDailyDashboard",
+        "content": "[2026-12-04] 資料數量正常, 開始進行盤後篩選及評分排行",
+        "result": "start"
+    },
+    {
         "id": 18990016,
         "log_time": "2026-12-04 21:26:05",
         "log_type": "updateAllHistory",
