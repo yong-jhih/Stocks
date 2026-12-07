@@ -2263,11 +2263,18 @@ function analyzeMarketTrend(PDO $pdo): void
     // =========================================================
     // 1. 60日大盤資料
     // =========================================================
-    $sql = "SELECT * FROM market_daily ORDER BY trade_date DESC LIMIT 60";
+    // 2026-12-03 修正：原本只抓60筆，但60日漲跌幅需要「60個交易日前」那一筆
+    // 當比較基準，也就是第61筆，$rows[60]永遠不存在、isset()恆為false，
+    // 60日變化率因此永遠算不出來（跟DB實際有多少天資料無關）。
+    // 改成多抓1筆（61筆）到 $rowsForLookback 專門提供這個比較基準，
+    // $rows 維持只取最新60筆，確保其他「近60日」的歷史圖表、P/C OI Ratio
+    // 百分位排名等邏輯完全不受影響。
+    $sql = "SELECT * FROM market_daily ORDER BY trade_date DESC LIMIT 61";
     $stmt = $pdo->prepare($sql);
     $stmt->execute();
-    $rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
-    if (empty($rows)) throw new RuntimeException('查詢不到大盤歷史資料');
+    $rowsForLookback = $stmt->fetchAll(PDO::FETCH_ASSOC);
+    if (empty($rowsForLookback)) throw new RuntimeException('查詢不到大盤歷史資料');
+    $rows = array_slice($rowsForLookback, 0, 60);
     $latest = $rows[0];
     $targetDate = $latest['trade_date'];
 
@@ -2284,8 +2291,8 @@ function analyzeMarketTrend(PDO $pdo): void
         if ($prevClose != 0) $changePercent = (($close - $prevClose) / $prevClose) * 100;
     }
     foreach ([5, 20, 60] as $days) {
-        if (!isset($rows[$days])) continue;
-        $base = (float)$rows[$days]['twii_close'];
+        if (!isset($rowsForLookback[$days])) continue;
+        $base = (float)$rowsForLookback[$days]['twii_close'];
         if ($base == 0) continue;
         ${"change{$days}d"} = (($close - $base) / $base) * 100;
     }
