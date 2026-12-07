@@ -1,5 +1,110 @@
 [
     {
+        "id": 19110015,
+        "log_time": "2026-12-07 16:03:27",
+        "log_type": "dbClean",
+        "content": "資料庫維護完成",
+        "result": "end"
+    },
+    {
+        "id": 19110014,
+        "log_time": "2026-12-07 16:03:27",
+        "log_type": "dbClean",
+        "content": "system_logs 資料清理成功: 共刪除 132 筆",
+        "result": "success"
+    },
+    {
+        "id": 19110013,
+        "log_time": "2026-12-07 16:03:27",
+        "log_type": "dbClean",
+        "content": "stock_shareholder 資料清理成功: 共刪除 0 筆",
+        "result": "success"
+    },
+    {
+        "id": 19110012,
+        "log_time": "2026-12-07 16:03:26",
+        "log_type": "dbClean",
+        "content": "etf_component 資料清理成功: 共刪除 300 筆",
+        "result": "success"
+    },
+    {
+        "id": 19110011,
+        "log_time": "2026-12-07 16:03:26",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_sbl_sold 資料清理成功: 共刪除 1626 筆",
+        "result": "success"
+    },
+    {
+        "id": 19110010,
+        "log_time": "2026-12-07 16:03:26",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_sbl_total 資料清理成功: 共刪除 1465 筆",
+        "result": "success"
+    },
+    {
+        "id": 19110009,
+        "log_time": "2026-12-07 16:03:25",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_margin 資料清理成功: 共刪除 1604 筆",
+        "result": "success"
+    },
+    {
+        "id": 19110008,
+        "log_time": "2026-12-07 16:03:25",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_insti 資料清理成功: 共刪除 1587 筆",
+        "result": "success"
+    },
+    {
+        "id": 19110007,
+        "log_time": "2026-12-07 16:03:25",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_history 資料清理成功: 共刪除 1777 筆",
+        "result": "success"
+    },
+    {
+        "id": 19110006,
+        "log_time": "2026-12-07 16:03:24",
+        "log_type": "dbClean",
+        "content": "stock_sbl_sold 資料清理成功: 共刪除 2124 筆",
+        "result": "success"
+    },
+    {
+        "id": 19110005,
+        "log_time": "2026-12-07 16:03:24",
+        "log_type": "dbClean",
+        "content": "stock_sbl_total 資料清理成功: 共刪除 1996 筆",
+        "result": "success"
+    },
+    {
+        "id": 19110004,
+        "log_time": "2026-12-07 16:03:24",
+        "log_type": "dbClean",
+        "content": "stock_margin 資料清理成功: 共刪除 2118 筆",
+        "result": "success"
+    },
+    {
+        "id": 19110003,
+        "log_time": "2026-12-07 16:03:23",
+        "log_type": "dbClean",
+        "content": "stock_insti 資料清理成功: 共刪除 2153 筆",
+        "result": "success"
+    },
+    {
+        "id": 19110002,
+        "log_time": "2026-12-07 16:03:23",
+        "log_type": "dbClean",
+        "content": "stock_history 資料清理成功: 共刪除 2174 筆",
+        "result": "success"
+    },
+    {
+        "id": 19110001,
+        "log_time": "2026-12-07 16:03:23",
+        "log_type": "dbClean",
+        "content": "開始進行資料庫維護",
+        "result": "start"
+    },
+    {
         "id": 19080002,
         "log_time": "2026-12-05 12:56:34",
         "log_type": "insertTDCC",
@@ -1941,930 +2046,6 @@
     {
         "id": 18510001,
         "log_time": "2026-11-27 16:03:15",
-        "log_type": "dbClean",
-        "content": "開始進行資料庫維護",
-        "result": "start"
-    },
-    {
-        "id": 18480011,
-        "log_time": "2026-11-26 21:49:58",
-        "log_type": "update00991A",
-        "content": "00991A 成分股資料更新完成, 共耗時 1.14 秒",
-        "result": "end"
-    },
-    {
-        "id": 18480010,
-        "log_time": "2026-11-26 21:49:57",
-        "log_type": "update00991A",
-        "content": "取得交易日期 [2026-11-26], 開始更新 00991A 成分股資料",
-        "result": "start"
-    },
-    {
-        "id": 18480009,
-        "log_time": "2026-11-26 21:49:57",
-        "log_type": "update00403A",
-        "content": "00403A 成分股資料更新完成, 共耗時 1.14 秒",
-        "result": "end"
-    },
-    {
-        "id": 18480008,
-        "log_time": "2026-11-26 21:49:56",
-        "log_type": "update00403A",
-        "content": "取得交易日期 [2026-11-26], 開始更新 00403A 成分股資料",
-        "result": "start"
-    },
-    {
-        "id": 18480007,
-        "log_time": "2026-11-26 21:49:56",
-        "log_type": "update00981A",
-        "content": "00981A 成分股資料更新完成, 共耗時 1.47 秒",
-        "result": "end"
-    },
-    {
-        "id": 18480006,
-        "log_time": "2026-11-26 21:49:54",
-        "log_type": "update00981A",
-        "content": "取得交易日期 [2026-11-26], 開始更新 00981A 成分股資料",
-        "result": "start"
-    },
-    {
-        "id": 18480005,
-        "log_time": "2026-11-26 21:49:54",
-        "log_type": "generateDailyDashboard",
-        "content": "[2026-11-26] 盤後篩選及評分排行已完成, 共耗時 437.46 秒",
-        "result": "end"
-    },
-    {
-        "id": 18480004,
-        "log_time": "2026-11-26 21:49:38",
-        "log_type": "trackComboPerformance",
-        "content": "[2026-11-26] 組合追蹤資料已更新，累積共 14101 筆",
-        "result": "success"
-    },
-    {
-        "id": 18480003,
-        "log_time": "2026-11-26 21:49:37",
-        "log_type": "topPerformingGenerateDailyDashboard",
-        "content": "[2026-11-26] 排行分析完成，共 697 檔",
-        "result": "success"
-    },
-    {
-        "id": 18480002,
-        "log_time": "2026-11-26 21:49:37",
-        "log_type": "generateDailyDashboard",
-        "content": "[2026-11-26] 篩選分析完成，共 0 檔",
-        "result": "success"
-    },
-    {
-        "id": 18480001,
-        "log_time": "2026-11-26 21:42:37",
-        "log_type": "generateDailyDashboard",
-        "content": "[2026-11-26] 資料數量正常, 開始進行盤後篩選及評分排行",
-        "result": "start"
-    },
-    {
-        "id": 18450016,
-        "log_time": "2026-11-26 21:00:34",
-        "log_type": "updateAllHistory",
-        "content": "歷史資料更新完畢, 等待下階段進入分析",
-        "result": "waitting"
-    },
-    {
-        "id": 18450015,
-        "log_time": "2026-11-26 21:00:34",
-        "log_type": "updateAllTPExHistory",
-        "content": "更新上櫃盤後資料結束, 共耗時 475.58 秒",
-        "result": "end"
-    },
-    {
-        "id": 18450014,
-        "log_time": "2026-11-26 21:00:34",
-        "log_type": "insertSBLSold",
-        "content": "2026-11-26 上櫃公司 借券賣出餘額 更新完成,共新增 818 筆,耗時 86.47 秒",
-        "result": "success"
-    },
-    {
-        "id": 18450013,
-        "log_time": "2026-11-26 20:59:07",
-        "log_type": "insertTPExSBLTotal",
-        "content": "2026-11-26 上櫃公司 借券餘額 更新完成,共新增 741 筆,耗時 78.13 秒",
-        "result": "success"
-    },
-    {
-        "id": 18450012,
-        "log_time": "2026-11-26 20:57:48",
-        "log_type": "insertTPExMargin",
-        "content": "2026-11-26 上櫃公司 融資融券彙總 更新完成,共新增 806 筆,耗時 85.13 秒",
-        "result": "success"
-    },
-    {
-        "id": 18450011,
-        "log_time": "2026-11-26 20:56:23",
-        "log_type": "insertTPExInsti",
-        "content": "2026-11-26 上櫃公司 三大法人買賣超 更新完成,共新增 773 筆,耗時 81.89 秒",
-        "result": "success"
-    },
-    {
-        "id": 18450010,
-        "log_time": "2026-11-26 20:55:01",
-        "log_type": "insertTPExHistory",
-        "content": "2026-11-26 上櫃個股日成交 更新完成,共新增 896 筆,耗時 94.68 秒",
-        "result": "success"
-    },
-    {
-        "id": 18450009,
-        "log_time": "2026-11-26 20:52:38",
-        "log_type": "updateAllTPExHistory",
-        "content": "取得交易日期 [2026-11-26] 開始更新上櫃盤後資料",
-        "result": "start"
-    },
-    {
-        "id": 18450008,
-        "log_time": "2026-11-26 20:52:38",
-        "log_type": "updateAllHistory",
-        "content": "更新上市盤後資料結束, 共耗時 603.41 秒",
-        "result": "end"
-    },
-    {
-        "id": 18450007,
-        "log_time": "2026-11-26 20:52:38",
-        "log_type": "insertSBLSold",
-        "content": "2026-11-26 借券賣出餘額 更新完成,共新增 1065 筆,耗時 112.29 秒",
-        "result": "success"
-    },
-    {
-        "id": 18450006,
-        "log_time": "2026-11-26 20:50:45",
-        "log_type": "insertSBLTotal",
-        "content": "2026-11-26 借券餘額 更新完成,共新增 1008 筆,耗時 106.33 秒",
-        "result": "success"
-    },
-    {
-        "id": 18450005,
-        "log_time": "2026-11-26 20:48:59",
-        "log_type": "insertMargin",
-        "content": "2026-11-26 融資融券彙總 更新完成,共新增 1063 筆,耗時 112.16 秒",
-        "result": "success"
-    },
-    {
-        "id": 18450004,
-        "log_time": "2026-11-26 20:47:06",
-        "log_type": "insertInsti",
-        "content": "2026-11-26 三大法人買賣超 更新完成,共新增 1085 筆,耗時 114.67 秒",
-        "result": "success"
-    },
-    {
-        "id": 18450003,
-        "log_time": "2026-11-26 20:45:11",
-        "log_type": "insertHistory",
-        "content": "2026-11-26 上市個股日成交 更新完成,共新增 1092 筆,耗時 115.59 秒",
-        "result": "success"
-    },
-    {
-        "id": 18450002,
-        "log_time": "2026-11-26 20:42:35",
-        "log_type": "updateAllHistory",
-        "content": "取得交易日期 [2026-11-26] 開始更新上市盤後資料",
-        "result": "start"
-    },
-    {
-        "id": 18450001,
-        "log_time": "2026-11-26 20:42:34",
-        "log_type": "updateAllHistory",
-        "content": "偵測 [2026-11-26] TWT93U 信用額度總量管制餘額已公布, 準備進行更新歷史資料",
-        "result": "waitting"
-    },
-    {
-        "id": 18420015,
-        "log_time": "2026-11-26 16:03:17",
-        "log_type": "dbClean",
-        "content": "資料庫維護完成",
-        "result": "end"
-    },
-    {
-        "id": 18420014,
-        "log_time": "2026-11-26 16:03:17",
-        "log_type": "dbClean",
-        "content": "system_logs 資料清理成功: 共刪除 0 筆",
-        "result": "success"
-    },
-    {
-        "id": 18420013,
-        "log_time": "2026-11-26 16:03:16",
-        "log_type": "dbClean",
-        "content": "stock_shareholder 資料清理成功: 共刪除 1985 筆",
-        "result": "success"
-    },
-    {
-        "id": 18420012,
-        "log_time": "2026-11-26 16:03:16",
-        "log_type": "dbClean",
-        "content": "etf_component 資料清理成功: 共刪除 150 筆",
-        "result": "success"
-    },
-    {
-        "id": 18420011,
-        "log_time": "2026-11-26 16:03:16",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_sbl_sold 資料清理成功: 共刪除 812 筆",
-        "result": "success"
-    },
-    {
-        "id": 18420010,
-        "log_time": "2026-11-26 16:03:15",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_sbl_total 資料清理成功: 共刪除 732 筆",
-        "result": "success"
-    },
-    {
-        "id": 18420009,
-        "log_time": "2026-11-26 16:03:15",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_margin 資料清理成功: 共刪除 800 筆",
-        "result": "success"
-    },
-    {
-        "id": 18420008,
-        "log_time": "2026-11-26 16:03:14",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_insti 資料清理成功: 共刪除 779 筆",
-        "result": "success"
-    },
-    {
-        "id": 18420007,
-        "log_time": "2026-11-26 16:03:14",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_history 資料清理成功: 共刪除 888 筆",
-        "result": "success"
-    },
-    {
-        "id": 18420006,
-        "log_time": "2026-11-26 16:03:14",
-        "log_type": "dbClean",
-        "content": "stock_sbl_sold 資料清理成功: 共刪除 1059 筆",
-        "result": "success"
-    },
-    {
-        "id": 18420005,
-        "log_time": "2026-11-26 16:03:13",
-        "log_type": "dbClean",
-        "content": "stock_sbl_total 資料清理成功: 共刪除 999 筆",
-        "result": "success"
-    },
-    {
-        "id": 18420004,
-        "log_time": "2026-11-26 16:03:13",
-        "log_type": "dbClean",
-        "content": "stock_margin 資料清理成功: 共刪除 1056 筆",
-        "result": "success"
-    },
-    {
-        "id": 18420003,
-        "log_time": "2026-11-26 16:03:12",
-        "log_type": "dbClean",
-        "content": "stock_insti 資料清理成功: 共刪除 1068 筆",
-        "result": "success"
-    },
-    {
-        "id": 18420002,
-        "log_time": "2026-11-26 16:03:12",
-        "log_type": "dbClean",
-        "content": "stock_history 資料清理成功: 共刪除 1086 筆",
-        "result": "success"
-    },
-    {
-        "id": 18420001,
-        "log_time": "2026-11-26 16:03:12",
-        "log_type": "dbClean",
-        "content": "開始進行資料庫維護",
-        "result": "start"
-    },
-    {
-        "id": 18390010,
-        "log_time": "2026-11-25 23:09:12",
-        "log_type": "update00991A",
-        "content": "00991A 成分股資料更新完成, 共耗時 1.59 秒",
-        "result": "end"
-    },
-    {
-        "id": 18390009,
-        "log_time": "2026-11-25 23:09:11",
-        "log_type": "update00991A",
-        "content": "取得交易日期 [2026-11-25], 開始更新 00991A 成分股資料",
-        "result": "start"
-    },
-    {
-        "id": 18390008,
-        "log_time": "2026-11-25 23:09:10",
-        "log_type": "update00403A",
-        "content": "00403A 成分股資料更新完成, 共耗時 1.61 秒",
-        "result": "end"
-    },
-    {
-        "id": 18390007,
-        "log_time": "2026-11-25 23:09:09",
-        "log_type": "update00403A",
-        "content": "取得交易日期 [2026-11-25], 開始更新 00403A 成分股資料",
-        "result": "start"
-    },
-    {
-        "id": 18390006,
-        "log_time": "2026-11-25 23:09:09",
-        "log_type": "update00981A",
-        "content": "00981A 成分股資料更新完成, 共耗時 2.26 秒",
-        "result": "end"
-    },
-    {
-        "id": 18390005,
-        "log_time": "2026-11-25 23:09:06",
-        "log_type": "update00981A",
-        "content": "取得交易日期 [2026-11-25], 開始更新 00981A 成分股資料",
-        "result": "start"
-    },
-    {
-        "id": 18390004,
-        "log_time": "2026-11-25 23:09:06",
-        "log_type": "generateDailyDashboard",
-        "content": "[2026-11-25] 盤後篩選及評分排行已完成, 共耗時 1345.93 秒",
-        "result": "end"
-    },
-    {
-        "id": 18390003,
-        "log_time": "2026-11-25 23:08:51",
-        "log_type": "trackComboPerformance",
-        "content": "[2026-11-25] 組合追蹤資料已更新，累積共 12058 筆",
-        "result": "success"
-    },
-    {
-        "id": 18390002,
-        "log_time": "2026-11-25 23:08:49",
-        "log_type": "topPerformingGenerateDailyDashboard",
-        "content": "[2026-11-25] 排行分析完成，共 693 檔",
-        "result": "success"
-    },
-    {
-        "id": 18390001,
-        "log_time": "2026-11-25 23:08:49",
-        "log_type": "generateDailyDashboard",
-        "content": "[2026-11-25] 篩選分析完成，共 0 檔",
-        "result": "success"
-    },
-    {
-        "id": 18360017,
-        "log_time": "2026-11-25 21:12:41",
-        "log_type": "generateDailyDashboard",
-        "content": "[2026-11-25] 資料數量正常, 開始進行盤後篩選及評分排行",
-        "result": "start"
-    },
-    {
-        "id": 18360016,
-        "log_time": "2026-11-25 21:07:47",
-        "log_type": "updateAllHistory",
-        "content": "歷史資料更新完畢, 等待下階段進入分析",
-        "result": "waitting"
-    },
-    {
-        "id": 18360015,
-        "log_time": "2026-11-25 21:07:47",
-        "log_type": "updateAllTPExHistory",
-        "content": "更新上櫃盤後資料結束, 共耗時 664.43 秒",
-        "result": "end"
-    },
-    {
-        "id": 18360014,
-        "log_time": "2026-11-25 21:07:47",
-        "log_type": "insertSBLSold",
-        "content": "2026-11-25 上櫃公司 借券賣出餘額 更新完成,共新增 818 筆,耗時 127.01 秒",
-        "result": "success"
-    },
-    {
-        "id": 18360013,
-        "log_time": "2026-11-25 21:05:40",
-        "log_type": "insertTPExSBLTotal",
-        "content": "2026-11-25 上櫃公司 借券餘額 更新完成,共新增 738 筆,耗時 114.91 秒",
-        "result": "success"
-    },
-    {
-        "id": 18360012,
-        "log_time": "2026-11-25 21:03:44",
-        "log_type": "insertTPExMargin",
-        "content": "2026-11-25 上櫃公司 融資融券彙總 更新完成,共新增 806 筆,耗時 124.43 秒",
-        "result": "success"
-    },
-    {
-        "id": 18360011,
-        "log_time": "2026-11-25 21:01:40",
-        "log_type": "insertTPExInsti",
-        "content": "2026-11-25 上櫃公司 三大法人買賣超 更新完成,共新增 781 筆,耗時 121.92 秒",
-        "result": "success"
-    },
-    {
-        "id": 18360010,
-        "log_time": "2026-11-25 20:59:37",
-        "log_type": "insertTPExHistory",
-        "content": "2026-11-25 上櫃個股日成交 更新完成,共新增 895 筆,耗時 140.33 秒",
-        "result": "success"
-    },
-    {
-        "id": 18360009,
-        "log_time": "2026-11-25 20:56:43",
-        "log_type": "updateAllTPExHistory",
-        "content": "取得交易日期 [2026-11-25] 開始更新上櫃盤後資料",
-        "result": "start"
-    },
-    {
-        "id": 18360008,
-        "log_time": "2026-11-25 20:56:43",
-        "log_type": "updateAllHistory",
-        "content": "更新上市盤後資料結束, 共耗時 849.9 秒",
-        "result": "end"
-    },
-    {
-        "id": 18360007,
-        "log_time": "2026-11-25 20:56:42",
-        "log_type": "insertSBLSold",
-        "content": "2026-11-25 借券賣出餘額 更新完成,共新增 1065 筆,耗時 164.8 秒",
-        "result": "success"
-    },
-    {
-        "id": 18360006,
-        "log_time": "2026-11-25 20:53:57",
-        "log_type": "insertSBLTotal",
-        "content": "2026-11-25 借券餘額 更新完成,共新增 1003 筆,耗時 154.38 秒",
-        "result": "success"
-    },
-    {
-        "id": 18360005,
-        "log_time": "2026-11-25 20:51:23",
-        "log_type": "insertMargin",
-        "content": "2026-11-25 融資融券彙總 更新完成,共新增 1063 筆,耗時 162.79 秒",
-        "result": "success"
-    },
-    {
-        "id": 18360004,
-        "log_time": "2026-11-25 20:48:39",
-        "log_type": "insertInsti",
-        "content": "2026-11-25 三大法人買賣超 更新完成,共新增 1085 筆,耗時 167.48 秒",
-        "result": "success"
-    },
-    {
-        "id": 18360003,
-        "log_time": "2026-11-25 20:45:52",
-        "log_type": "insertHistory",
-        "content": "2026-11-25 上市個股日成交 更新完成,共新增 1092 筆,耗時 171.11 秒",
-        "result": "success"
-    },
-    {
-        "id": 18360002,
-        "log_time": "2026-11-25 20:42:33",
-        "log_type": "updateAllHistory",
-        "content": "取得交易日期 [2026-11-25] 開始更新上市盤後資料",
-        "result": "start"
-    },
-    {
-        "id": 18360001,
-        "log_time": "2026-11-25 20:42:32",
-        "log_type": "updateAllHistory",
-        "content": "偵測 [2026-11-25] TWT93U 信用額度總量管制餘額已公布, 準備進行更新歷史資料",
-        "result": "waitting"
-    },
-    {
-        "id": 18330020,
-        "log_time": "2026-11-25 16:10:58",
-        "log_type": "dbClean",
-        "content": "資料庫維護完成",
-        "result": "end"
-    },
-    {
-        "id": 18330019,
-        "log_time": "2026-11-25 16:10:58",
-        "log_type": "dbClean",
-        "content": "system_logs 資料清理成功: 共刪除 2 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330018,
-        "log_time": "2026-11-25 16:10:58",
-        "log_type": "dbClean",
-        "content": "stock_shareholder 資料清理成功: 共刪除 0 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330017,
-        "log_time": "2026-11-25 16:10:57",
-        "log_type": "dbClean",
-        "content": "etf_component 資料清理成功: 共刪除 151 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330016,
-        "log_time": "2026-11-25 16:10:57",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_sbl_sold 資料清理成功: 共刪除 812 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330015,
-        "log_time": "2026-11-25 16:10:57",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_sbl_total 資料清理成功: 共刪除 732 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330014,
-        "log_time": "2026-11-25 16:10:56",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_margin 資料清理成功: 共刪除 800 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330013,
-        "log_time": "2026-11-25 16:10:56",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_insti 資料清理成功: 共刪除 785 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330012,
-        "log_time": "2026-11-25 16:10:56",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_history 資料清理成功: 共刪除 888 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330011,
-        "log_time": "2026-11-25 16:10:55",
-        "log_type": "dbClean",
-        "content": "stock_sbl_sold 資料清理成功: 共刪除 1059 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330010,
-        "log_time": "2026-11-25 16:10:55",
-        "log_type": "dbClean",
-        "content": "stock_sbl_total 資料清理成功: 共刪除 999 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330009,
-        "log_time": "2026-11-25 16:10:55",
-        "log_type": "dbClean",
-        "content": "stock_margin 資料清理成功: 共刪除 1056 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330008,
-        "log_time": "2026-11-25 16:10:54",
-        "log_type": "dbClean",
-        "content": "stock_insti 資料清理成功: 共刪除 1077 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330007,
-        "log_time": "2026-11-25 16:10:54",
-        "log_type": "dbClean",
-        "content": "stock_history 資料清理成功: 共刪除 1086 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330006,
-        "log_time": "2026-11-25 16:10:53",
-        "log_type": "dbClean",
-        "content": "開始進行資料庫維護",
-        "result": "start"
-    },
-    {
-        "id": 18330005,
-        "log_time": "2026-11-25 16:10:53",
-        "log_type": "updateStockProfile",
-        "content": "基本資料及產業別及次產業概念更新完成,共耗時 450.99 秒",
-        "result": "end"
-    },
-    {
-        "id": 18330004,
-        "log_time": "2026-11-25 16:10:53",
-        "log_type": "updateConcept",
-        "content": "概念股 更新完成,共更新 4192 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330003,
-        "log_time": "2026-11-25 16:08:25",
-        "log_type": "updateSubIndustry",
-        "content": "次產業 更新完成,共更新 6837 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330002,
-        "log_time": "2026-11-25 16:03:43",
-        "log_type": "updateIndustry",
-        "content": "產業別 更新完成,共更新 2653 筆",
-        "result": "success"
-    },
-    {
-        "id": 18330001,
-        "log_time": "2026-11-25 16:03:22",
-        "log_type": "updateStockProfile",
-        "content": "開始更新基本資料及產業別及次產業概念",
-        "result": "start"
-    },
-    {
-        "id": 18300012,
-        "log_time": "2026-11-24 21:45:01",
-        "log_type": "generateDailyDashboard",
-        "content": "[2026-11-24] 資料數量正常, 開始進行盤後篩選及評分排行",
-        "result": "start"
-    },
-    {
-        "id": 18300011,
-        "log_time": "2026-11-24 21:44:25",
-        "log_type": "update00991A",
-        "content": "00991A 成分股資料更新完成, 共耗時 1.16 秒",
-        "result": "end"
-    },
-    {
-        "id": 18300010,
-        "log_time": "2026-11-24 21:44:24",
-        "log_type": "update00991A",
-        "content": "取得交易日期 [2026-11-24], 開始更新 00991A 成分股資料",
-        "result": "start"
-    },
-    {
-        "id": 18300009,
-        "log_time": "2026-11-24 21:44:24",
-        "log_type": "update00403A",
-        "content": "00403A 成分股資料更新完成, 共耗時 1.12 秒",
-        "result": "end"
-    },
-    {
-        "id": 18300008,
-        "log_time": "2026-11-24 21:44:23",
-        "log_type": "update00403A",
-        "content": "取得交易日期 [2026-11-24], 開始更新 00403A 成分股資料",
-        "result": "start"
-    },
-    {
-        "id": 18300007,
-        "log_time": "2026-11-24 21:44:23",
-        "log_type": "update00981A",
-        "content": "00981A 成分股資料更新完成, 共耗時 1.26 秒",
-        "result": "end"
-    },
-    {
-        "id": 18300006,
-        "log_time": "2026-11-24 21:44:21",
-        "log_type": "update00981A",
-        "content": "取得交易日期 [2026-11-24], 開始更新 00981A 成分股資料",
-        "result": "start"
-    },
-    {
-        "id": 18300005,
-        "log_time": "2026-11-24 21:44:21",
-        "log_type": "generateDailyDashboard",
-        "content": "[2026-11-24] 盤後篩選及評分排行已完成, 共耗時 1901.96 秒",
-        "result": "end"
-    },
-    {
-        "id": 18300004,
-        "log_time": "2026-11-24 21:43:50",
-        "log_type": "trackComboPerformance",
-        "content": "[2026-11-24] 組合追蹤資料已更新，累積共 10027 筆",
-        "result": "success"
-    },
-    {
-        "id": 18300003,
-        "log_time": "2026-11-24 21:43:49",
-        "log_type": "topPerformingGenerateDailyDashboard",
-        "content": "[2026-11-24] 排行分析完成，共 699 檔",
-        "result": "success"
-    },
-    {
-        "id": 18300002,
-        "log_time": "2026-11-24 21:43:49",
-        "log_type": "generateDailyDashboard",
-        "content": "[2026-11-24] 篩選分析完成，共 1 檔",
-        "result": "success"
-    },
-    {
-        "id": 18300001,
-        "log_time": "2026-11-24 21:12:39",
-        "log_type": "generateDailyDashboard",
-        "content": "[2026-11-24] 資料數量正常, 開始進行盤後篩選及評分排行",
-        "result": "start"
-    },
-    {
-        "id": 18270016,
-        "log_time": "2026-11-24 21:02:54",
-        "log_type": "updateAllHistory",
-        "content": "歷史資料更新完畢, 等待下階段進入分析",
-        "result": "waitting"
-    },
-    {
-        "id": 18270015,
-        "log_time": "2026-11-24 21:02:54",
-        "log_type": "updateAllTPExHistory",
-        "content": "更新上櫃盤後資料結束, 共耗時 540.55 秒",
-        "result": "end"
-    },
-    {
-        "id": 18270014,
-        "log_time": "2026-11-24 21:02:54",
-        "log_type": "insertSBLSold",
-        "content": "2026-11-24 上櫃公司 借券賣出餘額 更新完成,共新增 818 筆,耗時 99.3 秒",
-        "result": "success"
-    },
-    {
-        "id": 18270013,
-        "log_time": "2026-11-24 21:01:14",
-        "log_type": "insertTPExSBLTotal",
-        "content": "2026-11-24 上櫃公司 借券餘額 更新完成,共新增 736 筆,耗時 90.91 秒",
-        "result": "success"
-    },
-    {
-        "id": 18270012,
-        "log_time": "2026-11-24 20:59:43",
-        "log_type": "insertTPExMargin",
-        "content": "2026-11-24 上櫃公司 融資融券彙總 更新完成,共新增 806 筆,耗時 98.91 秒",
-        "result": "success"
-    },
-    {
-        "id": 18270011,
-        "log_time": "2026-11-24 20:58:04",
-        "log_type": "insertTPExInsti",
-        "content": "2026-11-24 上櫃公司 三大法人買賣超 更新完成,共新增 804 筆,耗時 97.22 秒",
-        "result": "success"
-    },
-    {
-        "id": 18270010,
-        "log_time": "2026-11-24 20:56:27",
-        "log_type": "insertTPExHistory",
-        "content": "2026-11-24 上櫃個股日成交 更新完成,共新增 895 筆,耗時 109.43 秒",
-        "result": "success"
-    },
-    {
-        "id": 18270009,
-        "log_time": "2026-11-24 20:53:54",
-        "log_type": "updateAllTPExHistory",
-        "content": "取得交易日期 [2026-11-24] 開始更新上櫃盤後資料",
-        "result": "start"
-    },
-    {
-        "id": 18270008,
-        "log_time": "2026-11-24 20:53:53",
-        "log_type": "updateAllHistory",
-        "content": "更新上市盤後資料結束, 共耗時 679.41 秒",
-        "result": "end"
-    },
-    {
-        "id": 18270007,
-        "log_time": "2026-11-24 20:53:53",
-        "log_type": "insertSBLSold",
-        "content": "2026-11-24 借券賣出餘額 更新完成,共新增 1065 筆,耗時 129.35 秒",
-        "result": "success"
-    },
-    {
-        "id": 18270006,
-        "log_time": "2026-11-24 20:51:44",
-        "log_type": "insertSBLTotal",
-        "content": "2026-11-24 借券餘額 更新完成,共新增 1003 筆,耗時 122.46 秒",
-        "result": "success"
-    },
-    {
-        "id": 18270005,
-        "log_time": "2026-11-24 20:49:41",
-        "log_type": "insertMargin",
-        "content": "2026-11-24 融資融券彙總 更新完成,共新增 1063 筆,耗時 129.05 秒",
-        "result": "success"
-    },
-    {
-        "id": 18270004,
-        "log_time": "2026-11-24 20:47:32",
-        "log_type": "insertInsti",
-        "content": "2026-11-24 三大法人買賣超 更新完成,共新增 1076 筆,耗時 129.67 秒",
-        "result": "success"
-    },
-    {
-        "id": 18270003,
-        "log_time": "2026-11-24 20:45:22",
-        "log_type": "insertHistory",
-        "content": "2026-11-24 上市個股日成交 更新完成,共新增 1092 筆,耗時 136.2 秒",
-        "result": "success"
-    },
-    {
-        "id": 18270002,
-        "log_time": "2026-11-24 20:42:34",
-        "log_type": "updateAllHistory",
-        "content": "取得交易日期 [2026-11-24] 開始更新上市盤後資料",
-        "result": "start"
-    },
-    {
-        "id": 18270001,
-        "log_time": "2026-11-24 20:42:34",
-        "log_type": "updateAllHistory",
-        "content": "偵測 [2026-11-24] TWT93U 信用額度總量管制餘額已公布, 準備進行更新歷史資料",
-        "result": "waitting"
-    },
-    {
-        "id": 18240015,
-        "log_time": "2026-11-24 16:03:22",
-        "log_type": "dbClean",
-        "content": "資料庫維護完成",
-        "result": "end"
-    },
-    {
-        "id": 18240014,
-        "log_time": "2026-11-24 16:03:21",
-        "log_type": "dbClean",
-        "content": "system_logs 資料清理成功: 共刪除 43 筆",
-        "result": "success"
-    },
-    {
-        "id": 18240013,
-        "log_time": "2026-11-24 16:03:21",
-        "log_type": "dbClean",
-        "content": "stock_shareholder 資料清理成功: 共刪除 0 筆",
-        "result": "success"
-    },
-    {
-        "id": 18240012,
-        "log_time": "2026-11-24 16:03:21",
-        "log_type": "dbClean",
-        "content": "etf_component 資料清理成功: 共刪除 151 筆",
-        "result": "success"
-    },
-    {
-        "id": 18240011,
-        "log_time": "2026-11-24 16:03:21",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_sbl_sold 資料清理成功: 共刪除 811 筆",
-        "result": "success"
-    },
-    {
-        "id": 18240010,
-        "log_time": "2026-11-24 16:03:20",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_sbl_total 資料清理成功: 共刪除 732 筆",
-        "result": "success"
-    },
-    {
-        "id": 18240009,
-        "log_time": "2026-11-24 16:03:20",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_margin 資料清理成功: 共刪除 799 筆",
-        "result": "success"
-    },
-    {
-        "id": 18240008,
-        "log_time": "2026-11-24 16:03:20",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_insti 資料清理成功: 共刪除 799 筆",
-        "result": "success"
-    },
-    {
-        "id": 18240007,
-        "log_time": "2026-11-24 16:03:19",
-        "log_type": "dbClean",
-        "content": "TPEx_stock_history 資料清理成功: 共刪除 888 筆",
-        "result": "success"
-    },
-    {
-        "id": 18240006,
-        "log_time": "2026-11-24 16:03:19",
-        "log_type": "dbClean",
-        "content": "stock_sbl_sold 資料清理成功: 共刪除 1059 筆",
-        "result": "success"
-    },
-    {
-        "id": 18240005,
-        "log_time": "2026-11-24 16:03:19",
-        "log_type": "dbClean",
-        "content": "stock_sbl_total 資料清理成功: 共刪除 998 筆",
-        "result": "success"
-    },
-    {
-        "id": 18240004,
-        "log_time": "2026-11-24 16:03:19",
-        "log_type": "dbClean",
-        "content": "stock_margin 資料清理成功: 共刪除 1056 筆",
-        "result": "success"
-    },
-    {
-        "id": 18240003,
-        "log_time": "2026-11-24 16:03:18",
-        "log_type": "dbClean",
-        "content": "stock_insti 資料清理成功: 共刪除 1072 筆",
-        "result": "success"
-    },
-    {
-        "id": 18240002,
-        "log_time": "2026-11-24 16:03:18",
-        "log_type": "dbClean",
-        "content": "stock_history 資料清理成功: 共刪除 1086 筆",
-        "result": "success"
-    },
-    {
-        "id": 18240001,
-        "log_time": "2026-11-24 16:03:18",
         "log_type": "dbClean",
         "content": "開始進行資料庫維護",
         "result": "start"
