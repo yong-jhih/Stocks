@@ -107,6 +107,30 @@
         "stock_type": "ETF",
         "industry": ""
     },
+    "00421A": {
+        "stock_id": "00421A",
+        "stock_name": "主動摩根日本鑫收",
+        "stock_type": "ETF",
+        "industry": ""
+    },
+    "00422A": {
+        "stock_id": "00422A",
+        "stock_name": "主動摩根歐洲鑫收",
+        "stock_type": "ETF",
+        "industry": ""
+    },
+    "00423A": {
+        "stock_id": "00423A",
+        "stock_name": "主動聯博全球高息",
+        "stock_type": "ETF",
+        "industry": ""
+    },
+    "00425A": {
+        "stock_id": "00425A",
+        "stock_name": "主動聯博未來龍頭",
+        "stock_type": "ETF",
+        "industry": ""
+    },
     "0050": {
         "stock_id": "0050",
         "stock_name": "元大台灣50",
@@ -1544,6 +1568,12 @@
     "00982T": {
         "stock_id": "00982T",
         "stock_name": "平衡兆豐台美動能",
+        "stock_type": "ETF",
+        "industry": ""
+    },
+    "009830": {
+        "stock_id": "009830",
+        "stock_name": "中信金屬及礦業",
         "stock_type": "ETF",
         "industry": ""
     },

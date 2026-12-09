@@ -1,5 +1,145 @@
 [
     {
+        "id": 19290020,
+        "log_time": "2026-12-09 16:11:14",
+        "log_type": "dbClean",
+        "content": "資料庫維護完成",
+        "result": "end"
+    },
+    {
+        "id": 19290019,
+        "log_time": "2026-12-09 16:11:14",
+        "log_type": "dbClean",
+        "content": "system_logs 資料清理成功: 共刪除 2 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290018,
+        "log_time": "2026-12-09 16:11:13",
+        "log_type": "dbClean",
+        "content": "stock_shareholder 資料清理成功: 共刪除 0 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290017,
+        "log_time": "2026-12-09 16:11:13",
+        "log_type": "dbClean",
+        "content": "etf_component 資料清理成功: 共刪除 150 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290016,
+        "log_time": "2026-12-09 16:11:13",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_sbl_sold 資料清理成功: 共刪除 813 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290015,
+        "log_time": "2026-12-09 16:11:12",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_sbl_total 資料清理成功: 共刪除 731 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290014,
+        "log_time": "2026-12-09 16:11:12",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_margin 資料清理成功: 共刪除 802 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290013,
+        "log_time": "2026-12-09 16:11:12",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_insti 資料清理成功: 共刪除 790 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290012,
+        "log_time": "2026-12-09 16:11:11",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_history 資料清理成功: 共刪除 887 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290011,
+        "log_time": "2026-12-09 16:11:11",
+        "log_type": "dbClean",
+        "content": "stock_sbl_sold 資料清理成功: 共刪除 1062 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290010,
+        "log_time": "2026-12-09 16:11:11",
+        "log_type": "dbClean",
+        "content": "stock_sbl_total 資料清理成功: 共刪除 998 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290009,
+        "log_time": "2026-12-09 16:11:10",
+        "log_type": "dbClean",
+        "content": "stock_margin 資料清理成功: 共刪除 1059 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290008,
+        "log_time": "2026-12-09 16:11:10",
+        "log_type": "dbClean",
+        "content": "stock_insti 資料清理成功: 共刪除 1078 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290007,
+        "log_time": "2026-12-09 16:11:10",
+        "log_type": "dbClean",
+        "content": "stock_history 資料清理成功: 共刪除 1085 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290006,
+        "log_time": "2026-12-09 16:11:09",
+        "log_type": "dbClean",
+        "content": "開始進行資料庫維護",
+        "result": "start"
+    },
+    {
+        "id": 19290005,
+        "log_time": "2026-12-09 16:11:09",
+        "log_type": "updateStockProfile",
+        "content": "基本資料及產業別及次產業概念更新完成,共耗時 474.86 秒",
+        "result": "end"
+    },
+    {
+        "id": 19290004,
+        "log_time": "2026-12-09 16:11:09",
+        "log_type": "updateConcept",
+        "content": "概念股 更新完成,共更新 4207 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290003,
+        "log_time": "2026-12-09 16:08:46",
+        "log_type": "updateSubIndustry",
+        "content": "次產業 更新完成,共更新 6890 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290002,
+        "log_time": "2026-12-09 16:03:42",
+        "log_type": "updateIndustry",
+        "content": "產業別 更新完成,共更新 2666 筆",
+        "result": "success"
+    },
+    {
+        "id": 19290001,
+        "log_time": "2026-12-09 16:03:14",
+        "log_type": "updateStockProfile",
+        "content": "開始更新基本資料及產業別及次產業概念",
+        "result": "start"
+    },
+    {
         "id": 19260011,
         "log_time": "2026-12-08 21:30:05",
         "log_type": "update00991A",
@@ -2224,19 +2364,5 @@
         "log_type": "dbClean",
         "content": "開始進行資料庫維護",
         "result": "start"
-    },
-    {
-        "id": 18600002,
-        "log_time": "2026-11-28 12:56:55",
-        "log_type": "insertTDCC",
-        "content": "股東人數更新完成, 共耗時 323.54 秒",
-        "result": "end"
-    },
-    {
-        "id": 18600001,
-        "log_time": "2026-11-28 12:51:31",
-        "log_type": "insertTDCC",
-        "content": "取得本周最新交易日期 [ 2026-11-27 ] 股東人數資料, 開始更新",
-        "result": "end"
     }
 ]
