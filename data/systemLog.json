@@ -1,5 +1,82 @@
 [
     {
+        "id": 19650011,
+        "log_time": "2026-12-14 21:20:18",
+        "log_type": "update00991A",
+        "content": "00991A 成分股資料更新完成, 共耗時 1.11 秒",
+        "result": "end"
+    },
+    {
+        "id": 19650010,
+        "log_time": "2026-12-14 21:20:17",
+        "log_type": "update00991A",
+        "content": "取得交易日期 [2026-12-14], 開始更新 00991A 成分股資料",
+        "result": "start"
+    },
+    {
+        "id": 19650009,
+        "log_time": "2026-12-14 21:20:16",
+        "log_type": "update00403A",
+        "content": "00403A 成分股資料更新完成, 共耗時 1.11 秒",
+        "result": "end"
+    },
+    {
+        "id": 19650008,
+        "log_time": "2026-12-14 21:20:15",
+        "log_type": "update00403A",
+        "content": "取得交易日期 [2026-12-14], 開始更新 00403A 成分股資料",
+        "result": "start"
+    },
+    {
+        "id": 19650007,
+        "log_time": "2026-12-14 21:20:15",
+        "log_type": "update00981A",
+        "content": "00981A 成分股資料更新完成, 共耗時 1.27 秒",
+        "result": "end"
+    },
+    {
+        "id": 19650006,
+        "log_time": "2026-12-14 21:20:14",
+        "log_type": "update00981A",
+        "content": "取得交易日期 [2026-12-14], 開始更新 00981A 成分股資料",
+        "result": "start"
+    },
+    {
+        "id": 19650005,
+        "log_time": "2026-12-14 21:20:14",
+        "log_type": "generateDailyDashboard",
+        "content": "[2026-12-14] 盤後篩選及評分排行已完成, 共耗時 419.51 秒",
+        "result": "end"
+    },
+    {
+        "id": 19650004,
+        "log_time": "2026-12-14 21:19:58",
+        "log_type": "trackComboPerformance",
+        "content": "[2026-12-14] 組合追蹤資料已更新，累積共 37738 筆",
+        "result": "success"
+    },
+    {
+        "id": 19650003,
+        "log_time": "2026-12-14 21:19:57",
+        "log_type": "topPerformingGenerateDailyDashboard",
+        "content": "[2026-12-14] 排行分析完成，共 622 檔",
+        "result": "success"
+    },
+    {
+        "id": 19650002,
+        "log_time": "2026-12-14 21:19:56",
+        "log_type": "generateDailyDashboard",
+        "content": "[2026-12-14] 篩選分析完成，共 0 檔",
+        "result": "success"
+    },
+    {
+        "id": 19650001,
+        "log_time": "2026-12-14 21:13:14",
+        "log_type": "generateDailyDashboard",
+        "content": "[2026-12-14] 資料數量正常, 開始進行盤後篩選及評分排行",
+        "result": "start"
+    },
+    {
         "id": 19620017,
         "log_time": "2026-12-14 21:02:38",
         "log_type": "updateAllHistory",
