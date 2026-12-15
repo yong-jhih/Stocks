@@ -1,13 +1,13 @@
 <?php
 require_once("init.php");
 
-if (
-    file_exists("data/{$targetDate}_self-select.json") &&
-    file_exists("data/{$targetDate}_self-charts.json")
-) {
-    echo '分析資料已存在';
-    exit(0);
-}
+// if (
+//     file_exists("data/{$targetDate}_self-select.json") &&
+//     file_exists("data/{$targetDate}_self-charts.json")
+// ) {
+//     echo '分析資料已存在';
+//     exit(0);
+// }
 
 $stockJson = getenv('STOCK_DATA');
 $stocks = json_decode($stockJson, true);
