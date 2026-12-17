@@ -39,7 +39,7 @@ if (
         $resultsTWSE = selfSelectGenerateDailyDashboard($pdo, $targetDate, $tableTWSE, $stockList);
         $resultsTPEx = selfSelectGenerateDailyDashboard($pdo, $targetDate, $tableTPEx, $stockList);
         $resultsMix = [...$resultsTWSE, ...$resultsTPEx];
-        createJsonFile($pdo, "{$targetDate}_self-select", $resultsMix);
+        createJsonFile($pdo, "{$targetDate}_self-select", $resultsMix, false);
         renewCharts($pdo, $targetDate, 'self-select', 'self-charts');
         callGAS([
             'date' => $targetDate,
