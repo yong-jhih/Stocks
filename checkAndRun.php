@@ -102,7 +102,7 @@ if (isset($SBLSoldData['status']) && $SBLSoldData['status'] == 'error' || empty(
                 if (
                     $item['strategy_type'] == '籌碼潛伏' &&
                     in_array('法人鎖碼', $item['matched_combos'] ?? [], true) &&
-                    in_array($item['rating'], ['A', 'B'], true)
+                    in_array($item['rating'], ['A', 'B', 'C'], true)
                 ) {
                     $filter[] = $item;
                 }
