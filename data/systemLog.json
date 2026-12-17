@@ -1,5 +1,110 @@
 [
     {
+        "id": 19890015,
+        "log_time": "2026-12-17 16:03:16",
+        "log_type": "dbClean",
+        "content": "資料庫維護完成",
+        "result": "end"
+    },
+    {
+        "id": 19890014,
+        "log_time": "2026-12-17 16:03:15",
+        "log_type": "dbClean",
+        "content": "system_logs 資料清理成功: 共刪除 0 筆",
+        "result": "success"
+    },
+    {
+        "id": 19890013,
+        "log_time": "2026-12-17 16:03:15",
+        "log_type": "dbClean",
+        "content": "stock_shareholder 資料清理成功: 共刪除 1983 筆",
+        "result": "success"
+    },
+    {
+        "id": 19890012,
+        "log_time": "2026-12-17 16:03:15",
+        "log_type": "dbClean",
+        "content": "etf_component 資料清理成功: 共刪除 150 筆",
+        "result": "success"
+    },
+    {
+        "id": 19890011,
+        "log_time": "2026-12-17 16:03:14",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_sbl_sold 資料清理成功: 共刪除 813 筆",
+        "result": "success"
+    },
+    {
+        "id": 19890010,
+        "log_time": "2026-12-17 16:03:14",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_sbl_total 資料清理成功: 共刪除 729 筆",
+        "result": "success"
+    },
+    {
+        "id": 19890009,
+        "log_time": "2026-12-17 16:03:14",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_margin 資料清理成功: 共刪除 802 筆",
+        "result": "success"
+    },
+    {
+        "id": 19890008,
+        "log_time": "2026-12-17 16:03:13",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_insti 資料清理成功: 共刪除 792 筆",
+        "result": "success"
+    },
+    {
+        "id": 19890007,
+        "log_time": "2026-12-17 16:03:13",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_history 資料清理成功: 共刪除 887 筆",
+        "result": "success"
+    },
+    {
+        "id": 19890006,
+        "log_time": "2026-12-17 16:03:13",
+        "log_type": "dbClean",
+        "content": "stock_sbl_sold 資料清理成功: 共刪除 1062 筆",
+        "result": "success"
+    },
+    {
+        "id": 19890005,
+        "log_time": "2026-12-17 16:03:13",
+        "log_type": "dbClean",
+        "content": "stock_sbl_total 資料清理成功: 共刪除 1001 筆",
+        "result": "success"
+    },
+    {
+        "id": 19890004,
+        "log_time": "2026-12-17 16:03:12",
+        "log_type": "dbClean",
+        "content": "stock_margin 資料清理成功: 共刪除 1059 筆",
+        "result": "success"
+    },
+    {
+        "id": 19890003,
+        "log_time": "2026-12-17 16:03:12",
+        "log_type": "dbClean",
+        "content": "stock_insti 資料清理成功: 共刪除 1071 筆",
+        "result": "success"
+    },
+    {
+        "id": 19890002,
+        "log_time": "2026-12-17 16:03:12",
+        "log_type": "dbClean",
+        "content": "stock_history 資料清理成功: 共刪除 1085 筆",
+        "result": "success"
+    },
+    {
+        "id": 19890001,
+        "log_time": "2026-12-17 16:03:11",
+        "log_type": "dbClean",
+        "content": "開始進行資料庫維護",
+        "result": "start"
+    },
+    {
         "id": 19860011,
         "log_time": "2026-12-16 21:45:02",
         "log_type": "update00991A",
