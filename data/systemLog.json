@@ -1,5 +1,75 @@
 [
     {
+        "id": 19950010,
+        "log_time": "2026-12-17 22:04:51",
+        "log_type": "update00991A",
+        "content": "00991A 成分股資料更新完成, 共耗時 1.56 秒",
+        "result": "end"
+    },
+    {
+        "id": 19950009,
+        "log_time": "2026-12-17 22:04:49",
+        "log_type": "update00991A",
+        "content": "取得交易日期 [2026-12-17], 開始更新 00991A 成分股資料",
+        "result": "start"
+    },
+    {
+        "id": 19950008,
+        "log_time": "2026-12-17 22:04:49",
+        "log_type": "update00403A",
+        "content": "00403A 成分股資料更新完成, 共耗時 1.54 秒",
+        "result": "end"
+    },
+    {
+        "id": 19950007,
+        "log_time": "2026-12-17 22:04:47",
+        "log_type": "update00403A",
+        "content": "取得交易日期 [2026-12-17], 開始更新 00403A 成分股資料",
+        "result": "start"
+    },
+    {
+        "id": 19950006,
+        "log_time": "2026-12-17 22:04:47",
+        "log_type": "update00981A",
+        "content": "00981A 成分股資料更新完成, 共耗時 1.94 秒",
+        "result": "end"
+    },
+    {
+        "id": 19950005,
+        "log_time": "2026-12-17 22:04:45",
+        "log_type": "update00981A",
+        "content": "取得交易日期 [2026-12-17], 開始更新 00981A 成分股資料",
+        "result": "start"
+    },
+    {
+        "id": 19950004,
+        "log_time": "2026-12-17 22:04:45",
+        "log_type": "generateDailyDashboard",
+        "content": "[2026-12-17] 盤後篩選及評分排行已完成, 共耗時 368.11 秒",
+        "result": "end"
+    },
+    {
+        "id": 19950003,
+        "log_time": "2026-12-17 22:04:14",
+        "log_type": "trackComboPerformance",
+        "content": "[2026-12-17] 組合追蹤資料已更新，累積共 43193 筆",
+        "result": "success"
+    },
+    {
+        "id": 19950002,
+        "log_time": "2026-12-17 22:04:12",
+        "log_type": "topPerformingGenerateDailyDashboard",
+        "content": "[2026-12-17] 排行分析完成，共 610 檔",
+        "result": "success"
+    },
+    {
+        "id": 19950001,
+        "log_time": "2026-12-17 21:58:37",
+        "log_type": "generateDailyDashboard",
+        "content": "[2026-12-17] 資料數量正常, 開始進行盤後篩選及評分排行",
+        "result": "start"
+    },
+    {
         "id": 19920018,
         "log_time": "2026-12-17 21:40:33",
         "log_type": "updateAllHistory",
