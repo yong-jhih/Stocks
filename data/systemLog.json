@@ -1,5 +1,12 @@
 [
     {
+        "id": 20070011,
+        "log_time": "2026-12-18 21:48:18",
+        "log_type": "createJsonFile",
+        "content": "無法建立目錄: ",
+        "result": "error"
+    },
+    {
         "id": 20070010,
         "log_time": "2026-12-18 21:42:08",
         "log_type": "update00991A",
