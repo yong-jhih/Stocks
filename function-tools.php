@@ -332,7 +332,11 @@ function dbClean(PDO $pdo, string $table, string $dateColumn, int $days): void
 
 function renewCharts(PDO $pdo, string $targetDate, string $getCode, string $name): void
 {
-    $stockList = json_decode(file_get_contents("data/{$targetDate}_{$getCode}.json"), true);
+    $sourcePath = "data/{$targetDate}_{$getCode}.json";
+    if (!file_exists($sourcePath)) {
+        throw new Exception("renewCharts 來源檔案不存在: {$sourcePath}");
+    }
+    $stockList = json_decode(file_get_contents($sourcePath), true);
     $allData = [
         'date' => $targetDate,
         'stocks' => []

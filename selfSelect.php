@@ -39,7 +39,9 @@ if (
         $resultsTWSE = selfSelectGenerateDailyDashboard($pdo, $targetDate, $tableTWSE, $stockList);
         $resultsTPEx = selfSelectGenerateDailyDashboard($pdo, $targetDate, $tableTPEx, $stockList);
         $resultsMix = [...$resultsTWSE, ...$resultsTPEx];
-        createJsonFile($pdo, "{$targetDate}_self-select", $resultsMix, false);
+        if (createJsonFile($pdo, "{$targetDate}_self-select", $resultsMix, 'data', false) === null) {
+            throw new Exception("自選分析檔案寫入失敗: data/{$targetDate}_self-select.json");
+        }
         renewCharts($pdo, $targetDate, 'self-select', 'self-charts');
         callGAS([
             'date' => $targetDate,
