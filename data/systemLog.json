@@ -1,5 +1,19 @@
 [
     {
+        "id": 20100002,
+        "log_time": "2026-12-19 12:54:39",
+        "log_type": "insertTDCC",
+        "content": "股東人數更新完成, 共耗時 213.96 秒",
+        "result": "end"
+    },
+    {
+        "id": 20100001,
+        "log_time": "2026-12-19 12:51:05",
+        "log_type": "insertTDCC",
+        "content": "取得本周最新交易日期 [ 2026-12-18 ] 股東人數資料, 開始更新",
+        "result": "end"
+    },
+    {
         "id": 20070011,
         "log_time": "2026-12-18 21:48:18",
         "log_type": "createJsonFile",
