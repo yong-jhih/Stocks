@@ -1,5 +1,124 @@
 [
     {
+        "id": 20160017,
+        "log_time": "2026-12-21 21:36:23",
+        "log_type": "updateAllHistory",
+        "content": "歷史資料更新完畢, 等待下階段進入分析",
+        "result": "waitting"
+    },
+    {
+        "id": 20160016,
+        "log_time": "2026-12-21 21:36:23",
+        "log_type": "updateAllTPExHistory",
+        "content": "更新上櫃盤後資料結束, 共耗時 852.37 秒",
+        "result": "end"
+    },
+    {
+        "id": 20160015,
+        "log_time": "2026-12-21 21:36:23",
+        "log_type": "insertSBLSold",
+        "content": "2026-12-21 上櫃公司 借券賣出餘額 更新完成,共新增 823 筆,耗時 147.52 秒",
+        "result": "success"
+    },
+    {
+        "id": 20160014,
+        "log_time": "2026-12-21 21:33:55",
+        "log_type": "insertTPExSBLTotal",
+        "content": "2026-12-21 上櫃公司 借券餘額 更新完成,共新增 750 筆,耗時 134.51 秒",
+        "result": "success"
+    },
+    {
+        "id": 20160013,
+        "log_time": "2026-12-21 21:31:40",
+        "log_type": "insertTPExMargin",
+        "content": "2026-12-21 上櫃公司 融資融券彙總 更新完成,共新增 813 筆,耗時 145.88 秒",
+        "result": "success"
+    },
+    {
+        "id": 20160012,
+        "log_time": "2026-12-21 21:29:14",
+        "log_type": "insertTPExInsti",
+        "content": "2026-12-21 上櫃公司 三大法人買賣超 更新完成,共新增 772 筆,耗時 138.35 秒",
+        "result": "success"
+    },
+    {
+        "id": 20160011,
+        "log_time": "2026-12-21 21:26:55",
+        "log_type": "insertTPExHistory",
+        "content": "2026-12-21 上櫃個股日成交 更新完成,共新增 900 筆,耗時 161.46 秒",
+        "result": "success"
+    },
+    {
+        "id": 20160010,
+        "log_time": "2026-12-21 21:23:52",
+        "log_type": "getTPExSBLSold",
+        "content": "櫃買中心回傳資料異常, 準備執行第 1 次重試",
+        "result": "warning"
+    },
+    {
+        "id": 20160009,
+        "log_time": "2026-12-21 21:22:10",
+        "log_type": "updateAllTPExHistory",
+        "content": "取得交易日期 [2026-12-21] 開始更新上櫃盤後資料",
+        "result": "start"
+    },
+    {
+        "id": 20160008,
+        "log_time": "2026-12-21 21:22:10",
+        "log_type": "updateAllHistory",
+        "content": "更新上市盤後資料結束, 共耗時 981.11 秒",
+        "result": "end"
+    },
+    {
+        "id": 20160007,
+        "log_time": "2026-12-21 21:22:10",
+        "log_type": "insertSBLSold",
+        "content": "2026-12-21 借券賣出餘額 更新完成,共新增 1066 筆,耗時 191.12 秒",
+        "result": "success"
+    },
+    {
+        "id": 20160006,
+        "log_time": "2026-12-21 21:18:59",
+        "log_type": "insertSBLTotal",
+        "content": "2026-12-21 借券餘額 更新完成,共新增 1009 筆,耗時 180.78 秒",
+        "result": "success"
+    },
+    {
+        "id": 20160005,
+        "log_time": "2026-12-21 21:15:57",
+        "log_type": "insertMargin",
+        "content": "2026-12-21 融資融券彙總 更新完成,共新增 1064 筆,耗時 190.7 秒",
+        "result": "success"
+    },
+    {
+        "id": 20160004,
+        "log_time": "2026-12-21 21:12:46",
+        "log_type": "insertInsti",
+        "content": "2026-12-21 三大法人買賣超 更新完成,共新增 1086 筆,耗時 194.69 秒",
+        "result": "success"
+    },
+    {
+        "id": 20160003,
+        "log_time": "2026-12-21 21:09:31",
+        "log_type": "insertHistory",
+        "content": "2026-12-21 上市個股日成交 更新完成,共新增 1095 筆,耗時 196.28 秒",
+        "result": "success"
+    },
+    {
+        "id": 20160002,
+        "log_time": "2026-12-21 21:05:49",
+        "log_type": "updateAllHistory",
+        "content": "取得交易日期 [2026-12-21] 開始更新上市盤後資料",
+        "result": "start"
+    },
+    {
+        "id": 20160001,
+        "log_time": "2026-12-21 21:05:49",
+        "log_type": "updateAllHistory",
+        "content": "偵測 [2026-12-21] TWT93U 信用額度總量管制餘額已公布, 準備進行更新歷史資料",
+        "result": "waitting"
+    },
+    {
         "id": 20130015,
         "log_time": "2026-12-21 16:03:36",
         "log_type": "dbClean",
