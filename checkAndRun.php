@@ -70,7 +70,7 @@ if (isset($SBLSoldData['status']) && $SBLSoldData['status'] == 'error' || empty(
                 $comboPair = [$item['strategy_type'] ?? '', $item['ma_strategy'] ?? ''];
                 if (
                     in_array($comboPair, $goodComboPairs, false) &&
-                    ($item['score'] >= 46 && $item['score'] <= 79)
+                    (($item['score'] ?? 0) >= 46 && ($item['score'] ?? 0) <= 79)
                 ) {
                     $filter[] = $item;
                 }
