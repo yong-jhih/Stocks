@@ -63,7 +63,6 @@ if (isset($SBLSoldData['status']) && $SBLSoldData['status'] == 'error' || empty(
                 ['發動前夕', '均線盤整'],
                 ['發動前夕', '沿均線'],
                 ['觀察', '沿均線'],
-                ['籌碼潛伏', '均線上彎'],
                 ['短線轉強', '均線盤整'],
             ];
             $filter = [];
@@ -71,7 +70,7 @@ if (isset($SBLSoldData['status']) && $SBLSoldData['status'] == 'error' || empty(
                 $comboPair = [$item['strategy_type'] ?? '', $item['ma_strategy'] ?? ''];
                 if (
                     in_array($comboPair, $goodComboPairs, false) &&
-                    in_array($item['rating'], ['A', 'B', 'C'], true)
+                    ($item['score'] >= 46 && $item['score'] <= 79)
                 ) {
                     $filter[] = $item;
                 }
