@@ -1619,12 +1619,6 @@
         "stock_type": "TSE",
         "industry": "電子零組件業"
     },
-    "2314": {
-        "stock_id": "2314",
-        "stock_name": "台揚",
-        "stock_type": "TSE",
-        "industry": "通信網路業"
-    },
     "2316": {
         "stock_id": "2316",
         "stock_name": "楠梓電",
@@ -3853,7 +3847,7 @@
     },
     "3708": {
         "stock_id": "3708",
-        "stock_name": "上緯投控",
+        "stock_name": "上緯控股",
         "stock_type": "TSE",
         "industry": "綠能環保"
     },
@@ -5939,17 +5933,35 @@
         "stock_type": "TSE",
         "industry": "數位雲端"
     },
+    "7843": {
+        "stock_id": "7843",
+        "stock_name": "英柏得",
+        "stock_type": "TSE",
+        "industry": "半導體業"
+    },
     "7855": {
         "stock_id": "7855",
         "stock_name": "和運租車",
         "stock_type": "TSE",
         "industry": "其他"
     },
+    "7861": {
+        "stock_id": "7861",
+        "stock_name": "貝爾威勒",
+        "stock_type": "TSE",
+        "industry": "電子零組件業"
+    },
     "7867": {
         "stock_id": "7867",
         "stock_name": "特力屋",
         "stock_type": "TSE",
         "industry": "居家生活"
+    },
+    "7901": {
+        "stock_id": "7901",
+        "stock_name": "大大寬頻",
+        "stock_type": "TSE",
+        "industry": "通信網路業"
     },
     "8011": {
         "stock_id": "8011",
@@ -5998,6 +6010,12 @@
         "stock_name": "南電",
         "stock_type": "TSE",
         "industry": "電子零組件業"
+    },
+    "8058": {
+        "stock_id": "8058",
+        "stock_name": "耐特",
+        "stock_type": "TSE",
+        "industry": "其他電子業"
     },
     "8070": {
         "stock_id": "8070",
@@ -8486,6 +8504,12 @@
     "4563": {
         "stock_id": "4563",
         "stock_name": "百德",
+        "stock_type": "TPEx",
+        "industry": "電機機械"
+    },
+    "4565": {
+        "stock_id": "4565",
+        "stock_name": "宏偉",
         "stock_type": "TPEx",
         "industry": "電機機械"
     },
@@ -11213,6 +11237,12 @@
         "stock_type": "TPEx",
         "industry": "居家生活"
     },
+    "7801": {
+        "stock_id": "7801",
+        "stock_name": "華芸科技",
+        "stock_type": "TPEx",
+        "industry": "資訊服務業"
+    },
     "7805": {
         "stock_id": "7805",
         "stock_name": "威聯通",
@@ -11296,6 +11326,12 @@
         "stock_name": "宏于電機",
         "stock_type": "TPEx",
         "industry": "電機機械"
+    },
+    "7872": {
+        "stock_id": "7872",
+        "stock_name": "登豐",
+        "stock_type": "TPEx",
+        "industry": "半導體業"
     },
     "7889": {
         "stock_id": "7889",
@@ -12239,12 +12275,6 @@
         "stock_type": "ESM",
         "industry": "運動休閒"
     },
-    "4565": {
-        "stock_id": "4565",
-        "stock_name": "宏偉",
-        "stock_type": "ESM",
-        "industry": "電機機械"
-    },
     "4570": {
         "stock_id": "4570",
         "stock_name": "傑生",
@@ -12562,12 +12592,6 @@
         "stock_name": "沅聖",
         "stock_type": "ESM",
         "industry": "電腦及週邊設備業"
-    },
-    "6639": {
-        "stock_id": "6639",
-        "stock_name": "源大環能",
-        "stock_type": "ESM",
-        "industry": "油電燃氣業"
     },
     "6648": {
         "stock_id": "6648",
@@ -13469,12 +13493,6 @@
         "stock_type": "ESM",
         "industry": "建材營造"
     },
-    "7801": {
-        "stock_id": "7801",
-        "stock_name": "華芸科技",
-        "stock_type": "ESM",
-        "industry": "資訊服務業"
-    },
     "7808": {
         "stock_id": "7808",
         "stock_name": "訊聯智藥",
@@ -13559,12 +13577,6 @@
         "stock_type": "ESM",
         "industry": "資訊服務業"
     },
-    "7843": {
-        "stock_id": "7843",
-        "stock_name": "英柏得",
-        "stock_type": "ESM",
-        "industry": "半導體業"
-    },
     "7846": {
         "stock_id": "7846",
         "stock_name": "德揚",
@@ -13631,12 +13643,6 @@
         "stock_type": "ESM",
         "industry": "生技醫療業"
     },
-    "7861": {
-        "stock_id": "7861",
-        "stock_name": "貝爾威勒",
-        "stock_type": "ESM",
-        "industry": "電子零組件業"
-    },
     "7862": {
         "stock_id": "7862",
         "stock_name": "聚泰",
@@ -13678,12 +13684,6 @@
         "stock_name": "安立璽榮-KY",
         "stock_type": "ESM",
         "industry": "生技醫療業"
-    },
-    "7872": {
-        "stock_id": "7872",
-        "stock_name": "登豐",
-        "stock_type": "ESM",
-        "industry": "半導體業"
     },
     "7873": {
         "stock_id": "7873",
@@ -13828,12 +13828,6 @@
         "stock_name": "景美",
         "stock_type": "ESM",
         "industry": "半導體業"
-    },
-    "7901": {
-        "stock_id": "7901",
-        "stock_name": "大大寬頻",
-        "stock_type": "ESM",
-        "industry": "通信網路業"
     },
     "7902": {
         "stock_id": "7902",
@@ -14195,11 +14189,29 @@
         "stock_type": "ESM",
         "industry": "生技醫療業"
     },
-    "8058": {
-        "stock_id": "8058",
-        "stock_name": "耐特",
+    "7978": {
+        "stock_id": "7978",
+        "stock_name": "明昌國際",
         "stock_type": "ESM",
-        "industry": "其他電子業"
+        "industry": "其他"
+    },
+    "7979": {
+        "stock_id": "7979",
+        "stock_name": "中欣實業",
+        "stock_type": "ESM",
+        "industry": "其他"
+    },
+    "7982": {
+        "stock_id": "7982",
+        "stock_name": "森森燒肉",
+        "stock_type": "ESM",
+        "industry": "觀光餐旅"
+    },
+    "7983": {
+        "stock_id": "7983",
+        "stock_name": "欣亞",
+        "stock_type": "ESM",
+        "industry": "資訊服務業"
     },
     "8098": {
         "stock_id": "8098",
