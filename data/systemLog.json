@@ -1,5 +1,110 @@
 [
     {
+        "id": 20370015,
+        "log_time": "2026-12-24 16:03:21",
+        "log_type": "dbClean",
+        "content": "資料庫維護完成",
+        "result": "end"
+    },
+    {
+        "id": 20370014,
+        "log_time": "2026-12-24 16:03:21",
+        "log_type": "dbClean",
+        "content": "system_logs 資料清理成功: 共刪除 0 筆",
+        "result": "success"
+    },
+    {
+        "id": 20370013,
+        "log_time": "2026-12-24 16:03:21",
+        "log_type": "dbClean",
+        "content": "stock_shareholder 資料清理成功: 共刪除 1983 筆",
+        "result": "success"
+    },
+    {
+        "id": 20370012,
+        "log_time": "2026-12-24 16:03:21",
+        "log_type": "dbClean",
+        "content": "etf_component 資料清理成功: 共刪除 150 筆",
+        "result": "success"
+    },
+    {
+        "id": 20370011,
+        "log_time": "2026-12-24 16:03:20",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_sbl_sold 資料清理成功: 共刪除 813 筆",
+        "result": "success"
+    },
+    {
+        "id": 20370010,
+        "log_time": "2026-12-24 16:03:20",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_sbl_total 資料清理成功: 共刪除 732 筆",
+        "result": "success"
+    },
+    {
+        "id": 20370009,
+        "log_time": "2026-12-24 16:03:19",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_margin 資料清理成功: 共刪除 802 筆",
+        "result": "success"
+    },
+    {
+        "id": 20370008,
+        "log_time": "2026-12-24 16:03:19",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_insti 資料清理成功: 共刪除 767 筆",
+        "result": "success"
+    },
+    {
+        "id": 20370007,
+        "log_time": "2026-12-24 16:03:19",
+        "log_type": "dbClean",
+        "content": "TPEx_stock_history 資料清理成功: 共刪除 887 筆",
+        "result": "success"
+    },
+    {
+        "id": 20370006,
+        "log_time": "2026-12-24 16:03:18",
+        "log_type": "dbClean",
+        "content": "stock_sbl_sold 資料清理成功: 共刪除 1061 筆",
+        "result": "success"
+    },
+    {
+        "id": 20370005,
+        "log_time": "2026-12-24 16:03:18",
+        "log_type": "dbClean",
+        "content": "stock_sbl_total 資料清理成功: 共刪除 1001 筆",
+        "result": "success"
+    },
+    {
+        "id": 20370004,
+        "log_time": "2026-12-24 16:03:17",
+        "log_type": "dbClean",
+        "content": "stock_margin 資料清理成功: 共刪除 1058 筆",
+        "result": "success"
+    },
+    {
+        "id": 20370003,
+        "log_time": "2026-12-24 16:03:17",
+        "log_type": "dbClean",
+        "content": "stock_insti 資料清理成功: 共刪除 1075 筆",
+        "result": "success"
+    },
+    {
+        "id": 20370002,
+        "log_time": "2026-12-24 16:03:17",
+        "log_type": "dbClean",
+        "content": "stock_history 資料清理成功: 共刪除 1085 筆",
+        "result": "success"
+    },
+    {
+        "id": 20370001,
+        "log_time": "2026-12-24 16:03:16",
+        "log_type": "dbClean",
+        "content": "開始進行資料庫維護",
+        "result": "start"
+    },
+    {
         "id": 20340009,
         "log_time": "2026-12-23 22:22:49",
         "log_type": "update00991A",
