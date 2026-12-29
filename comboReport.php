@@ -63,9 +63,15 @@ if (empty($summary)) {
 // 寫實%/寫實上漲率 用的是 startDate 後一個交易日的開盤價進場，較接近真實可執行的報酬，
 // 兩者差距大的分組（尤其均線偏離/主升段加速這類噴出型）要特別注意。寫實欄位只有
 // 2026-11-18 之後累積的資料才有值，N實 不足或為 0 時會顯示 N/A。
+//
+// 2026-12-29 備註：alpha% = 寫實% 扣掉「同一個cohort(start_date~end_date)當天全市場平均
+// 寫實報酬」之後的超額報酬，用來排除大盤整體漲跌的干擾——多頭期間人人都漲、空頭期間人人
+// 都跌，原始的寫實%在這兩種情況下都無法反映「這個組合是不是真的比大盤強」，alpha才可以。
+// alpha勝率 = alpha為正的筆數佔比；一致性 = 這個組合出現過的cohort裡，有幾成cohort的
+// 平均alpha是正的(數字越高代表訊號越不是靠少數幾天的運氣撐起來的)。排序依alpha%由高到低。
 if (!$isCli) echo "<pre>";
 printf(
-    "%-10s %-10s %6s %8s %10s %10s %8s %10s %6s" . $nl,
+    "%-10s %-10s %6s %8s %10s %10s %8s %10s %6s | %8s %7s %6s %6s" . $nl,
     "策略分類",
     "均線策略",
     "N",
@@ -74,13 +80,21 @@ printf(
     "平均評分Δ",
     "寫實上漲率",
     "寫實%",
-    "N實"
+    "N實",
+    "alpha%",
+    "alpha勝率",
+    "cohort",
+    "一致性"
 );
 foreach ($summary as $row) {
     $realisticUpRate = $row['realistic_up_rate'] !== null ? sprintf('%6.1f%%', $row['realistic_up_rate']) : '   N/A';
     $realisticChg = $row['avg_realistic_price_chg_pct'] !== null ? sprintf('%7.2f%%', $row['avg_realistic_price_chg_pct']) : '    N/A';
+    $alphaChg = $row['avg_alpha'] !== null ? sprintf('%7.2f%%', $row['avg_alpha']) : '    N/A';
+    $alphaWinRate = $row['alpha_win_rate'] !== null ? sprintf('%6.1f%%', $row['alpha_win_rate']) : '   N/A';
+    $cohortStr = sprintf('%3d/%-3d', $row['cohort_positive'], $row['cohort_count']);
+    $consistencyStr = $row['cohort_consistency'] !== null ? sprintf('%5.1f%%', $row['cohort_consistency']) : '  N/A';
     printf(
-        "%-10s %-10s %6d %7.1f%% %9.2f%% %10.1f %10s %9s %6d" . $nl,
+        "%-10s %-10s %6d %7.1f%% %9.2f%% %10.1f %10s %9s %6d | %8s %7s %6s %6s" . $nl,
         $row['strategy_type'],
         $row['ma_strategy'],
         $row['n'],
@@ -89,7 +103,11 @@ foreach ($summary as $row) {
         $row['avg_score_chg'],
         $realisticUpRate,
         $realisticChg,
-        $row['realistic_n']
+        $row['realistic_n'],
+        $alphaChg,
+        $alphaWinRate,
+        $cohortStr,
+        $consistencyStr
     );
 }
 if (!$isCli) echo "</pre>";

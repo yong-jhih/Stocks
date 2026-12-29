@@ -558,10 +558,17 @@ function trackComboPerformance(PDO $pdo, string $targetDate, array $trackDaysLis
  * 讀取 data/comboTracking.json，依「策略分類 × 均線策略」分組統計平均漲跌幅／上漲率／評分變化。
  * 純粹是個報表工具，方便你或我快速檢視目前累積的追蹤資料，不寫入任何東西。
  *
+ * 2026-12-29 新增 alpha-adjusted 統計：alpha = 個股 realistic_price_chg_pct − 同一個
+ * (start_date, end_date) cohort 當天「全市場」(不受 $onlyInFilter 影響，永遠對比全部
+ * topPerforming 名單) 的平均報酬。原始的 avg_price_chg_pct / avg_realistic_price_chg_pct
+ * 只是原始平均報酬，多頭期間幾乎所有組合數字都會偏高、空頭期間都會偏低，沒辦法看出「這個
+ * 組合是不是真的比大盤強」；alpha扣掉同期大盤均值後才能看出組合本身的相對優劣，是
+ * 這個專案所有回測討論實際採用的判斷標準。
+ *
  * @param int $trackDays 只統計這個天數窗口的紀錄（對應 trackComboPerformance 的 $trackDaysList）
  * @param bool $onlyInFilter 若為 true，只統計當初有出現在 filter.json（盤後篩選精選名單）裡的股票
  * @param int $minSamples 樣本數低於這個門檻的分組不顯示，避免小樣本雜訊
- * @return array 依平均漲跌幅由高到低排序的分組統計
+ * @return array 依平均alpha由高到低排序的分組統計
  */
 function summarizeComboTracking(int $trackDays = 2, bool $onlyInFilter = false, int $minSamples = 5): array
 {
@@ -570,6 +577,25 @@ function summarizeComboTracking(int $trackDays = 2, bool $onlyInFilter = false, 
     $tracking = json_decode(file_get_contents($trackingPath), true);
     if (!is_array($tracking)) return [];
 
+    // --- Step 1：算出每個 cohort (start_date, end_date) 在這個 $trackDays 窗口下的
+    //     全市場平均寫實報酬，當作alpha的基準線。故意不受 $onlyInFilter 影響——
+    //     alpha永遠是「對比當時全市場」，不是「對比篩選後的子集合」。
+    $cohortSum = [];
+    $cohortCount = [];
+    foreach ($tracking as $r) {
+        if ($r['trading_days'] !== $trackDays) continue;
+        $realisticChgPct = $r['realistic_price_chg_pct'] ?? null;
+        if ($realisticChgPct === null) continue;
+        $cohortKey = $r['start_date'] . '|' . $r['end_date'];
+        $cohortSum[$cohortKey] = ($cohortSum[$cohortKey] ?? 0) + $realisticChgPct;
+        $cohortCount[$cohortKey] = ($cohortCount[$cohortKey] ?? 0) + 1;
+    }
+    $cohortMean = [];
+    foreach ($cohortSum as $k => $sum) {
+        $cohortMean[$k] = $sum / $cohortCount[$k];
+    }
+
+    // --- Step 2：依「策略分類 × 均線策略」分組，原有統計 + alpha統計一起累加
     $groups = [];
     foreach ($tracking as $r) {
         if ($r['trading_days'] !== $trackDays) continue;
@@ -587,7 +613,12 @@ function summarizeComboTracking(int $trackDays = 2, bool $onlyInFilter = false, 
                 // 用獨立的 realistic_n 計數，不能直接套用 $g['n']，避免過渡期分母錯誤
                 'realistic_n' => 0,
                 'realistic_up_count' => 0,
-                'realistic_price_chg_sum' => 0
+                'realistic_price_chg_sum' => 0,
+                // 2026-12-29 新增：alpha統計
+                'alpha_n' => 0,
+                'alpha_sum' => 0,
+                'alpha_up_count' => 0,
+                'cohort_alpha' => [] // cohortKey => ['sum'=>..,'n'=>..]，用來算cohort一致性
             ];
         }
         $groups[$key]['n']++;
@@ -600,12 +631,33 @@ function summarizeComboTracking(int $trackDays = 2, bool $onlyInFilter = false, 
             $groups[$key]['realistic_n']++;
             if ($realisticChgPct > 0) $groups[$key]['realistic_up_count']++;
             $groups[$key]['realistic_price_chg_sum'] += $realisticChgPct;
+
+            $cohortKey = $r['start_date'] . '|' . $r['end_date'];
+            if (isset($cohortMean[$cohortKey])) {
+                $alpha = $realisticChgPct - $cohortMean[$cohortKey];
+                $groups[$key]['alpha_n']++;
+                $groups[$key]['alpha_sum'] += $alpha;
+                if ($alpha > 0) $groups[$key]['alpha_up_count']++;
+                if (!isset($groups[$key]['cohort_alpha'][$cohortKey])) {
+                    $groups[$key]['cohort_alpha'][$cohortKey] = ['sum' => 0, 'n' => 0];
+                }
+                $groups[$key]['cohort_alpha'][$cohortKey]['sum'] += $alpha;
+                $groups[$key]['cohort_alpha'][$cohortKey]['n']++;
+            }
         }
     }
 
     $result = [];
     foreach ($groups as $g) {
         if ($g['n'] < $minSamples) continue;
+
+        // cohort一致性：這個組合出現過的cohort裡，有幾個cohort的「平均alpha」是正的
+        $cohortTotal = count($g['cohort_alpha']);
+        $cohortPositive = 0;
+        foreach ($g['cohort_alpha'] as $c) {
+            if ($c['n'] > 0 && ($c['sum'] / $c['n']) > 0) $cohortPositive++;
+        }
+
         $result[] = [
             'strategy_type' => $g['strategy_type'],
             'ma_strategy' => $g['ma_strategy'],
@@ -617,9 +669,18 @@ function summarizeComboTracking(int $trackDays = 2, bool $onlyInFilter = false, 
             // 避免被誤讀成「寫實報酬率是 0%」
             'realistic_n' => $g['realistic_n'],
             'realistic_up_rate' => $g['realistic_n'] > 0 ? round($g['realistic_up_count'] / $g['realistic_n'] * 100, 1) : null,
-            'avg_realistic_price_chg_pct' => $g['realistic_n'] > 0 ? round($g['realistic_price_chg_sum'] / $g['realistic_n'], 2) : null
+            'avg_realistic_price_chg_pct' => $g['realistic_n'] > 0 ? round($g['realistic_price_chg_sum'] / $g['realistic_n'], 2) : null,
+            // 2026-12-29 新增：alpha-adjusted 統計（扣除同cohort全市場均值後的超額報酬）
+            'alpha_n' => $g['alpha_n'],
+            'alpha_win_rate' => $g['alpha_n'] > 0 ? round($g['alpha_up_count'] / $g['alpha_n'] * 100, 1) : null,
+            'avg_alpha' => $g['alpha_n'] > 0 ? round($g['alpha_sum'] / $g['alpha_n'], 2) : null,
+            'cohort_count' => $cohortTotal,
+            'cohort_positive' => $cohortPositive,
+            'cohort_consistency' => $cohortTotal > 0 ? round($cohortPositive / $cohortTotal * 100, 1) : null,
         ];
     }
-    usort($result, fn($a, $b) => $b['avg_price_chg_pct'] <=> $a['avg_price_chg_pct']);
+    // 2026-12-29 改：排序依 avg_alpha 由高到低（原本依 avg_price_chg_pct，會被同期大盤漲跌帶著跑，
+    // 多頭期間人人都漲、空頭期間人人都跌，排序意義不大；alpha才是扣掉大盤之後的真實相對優劣）
+    usort($result, fn($a, $b) => ($b['avg_alpha'] ?? -999) <=> ($a['avg_alpha'] ?? -999));
     return $result;
 }
