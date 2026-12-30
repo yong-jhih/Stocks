@@ -29,6 +29,7 @@ if (isset($SBLSoldData['status']) && $SBLSoldData['status'] == 'error' || empty(
 ) {
     $start_time = microtime(true);
     $lineNotifyStr = '';
+    $observation = [];
     $log = testRetry($pdo);
     if (!($log['log_type'] === 'generateDailyDashboard' && ($log['result'] === 'start' || $log['result'] === 'retry'))) {
         writeLog($pdo, 'generateDailyDashboard', "[{$targetDate}] 資料數量正常, 開始進行盤後篩選及評分排行", 'start');
@@ -74,6 +75,7 @@ if (isset($SBLSoldData['status']) && $SBLSoldData['status'] == 'error' || empty(
                     (($item['vma10'] ?? 0) >= ($item['vma20'] ?? 0))
                 ) {
                     $filter[] = $item;
+                    $observation[] = [$item['stock_id'], $item['stock_name']];
                 }
             }
             if (count($filter) > 0) {
@@ -132,6 +134,16 @@ if (isset($SBLSoldData['status']) && $SBLSoldData['status'] == 'error' || empty(
                 "自營商共 " . $institutional['Dealer_self']['total'] . "億 (買進 " . $institutional['Dealer_self']['buy'] . "億/賣出 " . $institutional['Dealer_self']['sell'] . "億)\n" .
                 "自營商避險共 " . $institutional['Dealer_Hedging']['total'] . "億 (買進 " . $institutional['Dealer_Hedging']['buy'] . "億/賣出 " . $institutional['Dealer_Hedging']['sell'] . "億)\n\n";
             $lineNotifyStr = "{$institutionalStr}{$lineNotifyStr}";
+        }
+
+        if (count($observation) > 0) {
+            $lineNotifyStr .= "推薦觀察名單 " . count($observation) . " 檔\n";
+            foreach ($observation as $stock) {
+                $lineNotifyStr .= $stock[0] . " " . $stock[1] . "\n";
+            }
+            $lineNotifyStr .= "\n";
+        } else {
+            $lineNotifyStr .= "推薦觀察名單 0 檔\n\n";
         }
 
         updateSystemLog($pdo);
