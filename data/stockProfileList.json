@@ -5957,6 +5957,12 @@
         "stock_type": "TSE",
         "industry": "居家生活"
     },
+    "7874": {
+        "stock_id": "7874",
+        "stock_name": "禾碩康-KY",
+        "stock_type": "TSE",
+        "industry": "其他"
+    },
     "7901": {
         "stock_id": "7901",
         "stock_name": "大大寬頻",
@@ -10433,6 +10439,12 @@
         "stock_type": "TPEx",
         "industry": "電子零組件業"
     },
+    "6599": {
+        "stock_id": "6599",
+        "stock_name": "普達系統",
+        "stock_type": "TPEx",
+        "industry": "電腦及週邊設備業"
+    },
     "6603": {
         "stock_id": "6603",
         "stock_name": "富強鑫",
@@ -10855,7 +10867,7 @@
     },
     "6870": {
         "stock_id": "6870",
-        "stock_name": "騰雲",
+        "stock_name": "騰雲*",
         "stock_type": "TPEx",
         "industry": "數位雲端"
     },
@@ -11195,6 +11207,12 @@
         "stock_type": "TPEx",
         "industry": "觀光餐旅"
     },
+    "7762": {
+        "stock_id": "7762",
+        "stock_name": "吉晟生",
+        "stock_type": "TPEx",
+        "industry": "生技醫療業"
+    },
     "7767": {
         "stock_id": "7767",
         "stock_name": "仁大資訊",
@@ -11332,6 +11350,12 @@
         "stock_name": "登豐",
         "stock_type": "TPEx",
         "industry": "半導體業"
+    },
+    "7881": {
+        "stock_id": "7881",
+        "stock_name": "科明",
+        "stock_type": "TPEx",
+        "industry": "生技醫療業"
     },
     "7889": {
         "stock_id": "7889",
@@ -12037,7 +12061,7 @@
     },
     "1271": {
         "stock_id": "1271",
-        "stock_name": "晨暉生技",
+        "stock_name": "保威",
         "stock_type": "ESM",
         "industry": "生技醫療業"
     },
@@ -12550,12 +12574,6 @@
         "stock_name": "光禹國際",
         "stock_type": "ESM",
         "industry": "文化創意業"
-    },
-    "6599": {
-        "stock_id": "6599",
-        "stock_name": "普達系統",
-        "stock_type": "ESM",
-        "industry": "電腦及週邊設備業"
     },
     "6610": {
         "stock_id": "6610",
@@ -13397,12 +13415,6 @@
         "stock_type": "ESM",
         "industry": "綠能環保"
     },
-    "7762": {
-        "stock_id": "7762",
-        "stock_name": "吉晟生",
-        "stock_type": "ESM",
-        "industry": "生技醫療業"
-    },
     "7763": {
         "stock_id": "7763",
         "stock_name": "崇舜",
@@ -13726,12 +13738,6 @@
         "stock_name": "聖凰",
         "stock_type": "ESM",
         "industry": "半導體業"
-    },
-    "7881": {
-        "stock_id": "7881",
-        "stock_name": "科明",
-        "stock_type": "ESM",
-        "industry": "生技醫療業"
     },
     "7882": {
         "stock_id": "7882",
@@ -14212,6 +14218,18 @@
         "stock_name": "欣亞",
         "stock_type": "ESM",
         "industry": "資訊服務業"
+    },
+    "7985": {
+        "stock_id": "7985",
+        "stock_name": "磐石",
+        "stock_type": "ESM",
+        "industry": "生技醫療業"
+    },
+    "7986": {
+        "stock_id": "7986",
+        "stock_name": "長聯科技",
+        "stock_type": "ESM",
+        "industry": "生技醫療業"
     },
     "8098": {
         "stock_id": "8098",
