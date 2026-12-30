@@ -538,6 +538,8 @@ function trackComboPerformance(PDO $pdo, string $targetDate, array $trackDaysLis
                 'margin_balance_diff_sum5' => $s0['margin_balance_diff_sum5'] ?? null,
                 'sbl_sold_balance' => $s0['sbl_sold_balance'] ?? null,
                 'vma5' => $s0['vma5'] ?? null,
+                // 2026-12-29 新增：配合自選篩選新加的 vma10>=vma20 條件，開始累積資料供日後backtest
+                'vma10' => $s0['vma10'] ?? null,
                 'vma20' => $s0['vma20'] ?? null,
                 'bia5' => $s0['bia5'] ?? null,
                 'bia10' => $s0['bia10'] ?? null,
