@@ -1,14 +1,14 @@
 {
-    "date": "2026-12-30",
-    "score": 38,
+    "date": "2026-12-31",
+    "score": 35,
     "trend": "🔴 稍偏空",
     "scoreDetail": {
         "index": {
-            "score": -11,
+            "score": -13,
             "max": 35
         },
         "futures": {
-            "score": -14,
+            "score": -16,
             "max": 25
         },
         "sentiment": {
@@ -16,21 +16,17 @@
             "max": 20
         },
         "institutional": {
-            "score": -4,
+            "score": -6,
             "max": 20
         }
     },
     "index": {
-        "close": 39075.91,
-        "changePercent": 0.7774967220674268,
-        "change5d": 1.0562361301444845,
-        "change20d": -5.931939401117567,
-        "change60d": -19.186991466386385,
+        "close": 38835.27,
+        "changePercent": -0.6158269890579814,
+        "change5d": 4.196653012666907,
+        "change20d": -5.858478168700156,
+        "change60d": -19.88720543513106,
         "history": [
-            {
-                "date": "10\/02",
-                "value": 48475.74
-            },
             {
                 "date": "10\/05",
                 "value": 49712.04
@@ -266,32 +262,30 @@
             {
                 "date": "12\/30",
                 "value": 39075.91
+            },
+            {
+                "date": "12\/31",
+                "value": 38835.27
             }
         ]
     },
     "futures": {
         "txf": {
-            "long": 4192,
-            "short": 108744,
-            "net": -104552
+            "long": 5063,
+            "short": 107973,
+            "net": -102910
         },
         "mxf": {
-            "long": 3707,
-            "short": 4299,
-            "net": -592
+            "long": 4589,
+            "short": 4667,
+            "net": -78
         },
         "tmf": {
-            "long": 11050,
-            "short": 938,
-            "net": 10112
+            "long": 7166,
+            "short": 159,
+            "net": 7007
         },
         "history": [
-            {
-                "date": "10\/02",
-                "txf": -80304,
-                "mxf": 1033,
-                "tmf": -5988
-            },
             {
                 "date": "10\/05",
                 "txf": -77004,
@@ -645,20 +639,21 @@
                 "txf": -104552,
                 "mxf": -592,
                 "tmf": 10112
+            },
+            {
+                "date": "12\/31",
+                "txf": -102910,
+                "mxf": -78,
+                "tmf": 7007
             }
         ]
     },
     "sentiment": {
-        "retailRatio": 30.09,
-        "putCallRatio": 45.84,
-        "putCallRatioPercentile": 19.2,
+        "retailRatio": 27.79,
+        "putCallRatio": 54.12,
+        "putCallRatioPercentile": 37.5,
         "trend": "🟢 稍偏多",
         "history": [
-            {
-                "date": "10\/02",
-                "retailRatio": 16.96,
-                "putCallRatio": 80.84
-            },
             {
                 "date": "10\/05",
                 "retailRatio": -6.57,
@@ -953,46 +948,42 @@
                 "date": "12\/30",
                 "retailRatio": 30.09,
                 "putCallRatio": 45.84
+            },
+            {
+                "date": "12\/31",
+                "retailRatio": 27.79,
+                "putCallRatio": 54.12
             }
         ]
     },
     "institutional": {
         "total": {
-            "buy": 2036.2,
-            "sell": 2117,
-            "net": -80.8,
-            "ma20": -8.6
+            "buy": 2356.9,
+            "sell": 2556.3,
+            "net": -199.4,
+            "ma20": -18
         },
         "foreign": {
-            "buy": 1706.4,
-            "sell": 1870.8,
-            "net": -164.4
+            "buy": 1891.5,
+            "sell": 2106.2,
+            "net": -214.7
         },
         "trust": {
-            "buy": 210.2,
-            "sell": 190.6,
-            "net": 19.6
+            "buy": 396,
+            "sell": 400,
+            "net": -4
         },
         "dealer": {
-            "buy": 96.4,
-            "sell": 30.2,
-            "net": 66.2
+            "buy": 44.6,
+            "sell": 32.4,
+            "net": 12.2
         },
         "dealerRisk": {
-            "buy": 23.3,
-            "sell": 25.4,
-            "net": -2.1
+            "buy": 24.8,
+            "sell": 17.7,
+            "net": 7.1
         },
         "history": [
-            {
-                "date": "10\/02",
-                "total": 104.1,
-                "total20MA": null,
-                "foreign": 26.2,
-                "trust": 57.7,
-                "dealer": 47.4,
-                "dealerRisk": -27.1
-            },
             {
                 "date": "10\/05",
                 "total": 764.5,
@@ -1158,7 +1149,7 @@
             {
                 "date": "11\/03",
                 "total": -1464.5,
-                "total20MA": -715.4,
+                "total20MA": null,
                 "foreign": -1073.1,
                 "trust": 199.1,
                 "dealer": -87,
@@ -1523,6 +1514,15 @@
                 "trust": 19.6,
                 "dealer": 66.2,
                 "dealerRisk": -2.1
+            },
+            {
+                "date": "12\/31",
+                "total": -199.4,
+                "total20MA": -18,
+                "foreign": -214.7,
+                "trust": -4,
+                "dealer": 12.2,
+                "dealerRisk": 7.1
             }
         ]
     },
@@ -1537,11 +1537,7 @@
         },
         {
             "type": "bullish",
-            "text": "小台散戶明顯偏空，籌碼面對多方較有利"
-        },
-        {
-            "type": "warning",
-            "text": "選擇權 P\/C OI Ratio 偏低（百分位 19%），需留意市場過度樂觀"
+            "text": "小台散戶偏空，籌碼面對多方較有利"
         }
     ]
 }
